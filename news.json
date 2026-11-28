@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-28T13:50:48.260Z",
+  "updated": "2026-11-28T21:30:05.922Z",
   "world": [
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 13:36:36 GMT",
+      "pubDate": "Sat, 28 Nov 2026 18:01:05 GMT",
       "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+    },
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 28 Nov 2026 16:53:20 GMT",
+      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -14,10 +20,22 @@
       "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
     },
     {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
+      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+    },
+    {
       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 12:49:44 GMT",
+      "pubDate": "Sat, 28 Nov 2026 14:10:01 GMT",
       "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+    },
+    {
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 28 Nov 2026 07:31:14 GMT",
+      "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
     },
     {
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
@@ -26,22 +44,10 @@
       "description": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
     },
     {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
-      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
-    },
-    {
       "title": "Eight killed in Peruvian military helicopter crash",
       "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 28 Nov 2026 04:19:16 GMT",
       "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
-    },
-    {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 07:31:14 GMT",
-      "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
     },
     {
       "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
@@ -62,6 +68,12 @@
       "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
     },
     {
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 28 Nov 2026 01:31:28 GMT",
+      "description": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing."
+    },
+    {
       "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
       "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 27 Nov 2026 20:06:31 GMT",
@@ -78,22 +90,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 27 Nov 2026 17:19:31 GMT",
       "description": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children."
-    },
-    {
-      "title": "Millions of wives in South Asia unprotected from marital rape - study",
-      "link": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 27 Nov 2026 08:13:43 GMT",
-      "description": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not."
-    },
-    {
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 27 Nov 2026 16:46:47 GMT",
-      "description": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+        "pubDate": "Sat, 28 Nov 2026 12:32:26 -0500",
+        "description": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency."
+      },
+      {
+        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "pubDate": "Sat, 28 Nov 2026 09:28:45 -0500",
+        "description": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this."
+      },
       {
         "title": "Perspective: A hero&apos;s name lives on",
         "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
@@ -101,7 +113,7 @@
         "description": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins."
       },
       {
-        "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+        "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
         "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
         "pubDate": "Sat, 28 Nov 2026 06:32:37 -0500",
         "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives."
@@ -141,18 +153,6 @@
         "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
         "pubDate": "Fri, 27 Nov 2026 05:01:00 -0500",
         "description": "This week&apos;s celebration of Macy&apos;s 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end d"
-      },
-      {
-        "title": "Screen-free tweens try their hand at Dungeons &amp; Dragons",
-        "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-        "pubDate": "Fri, 27 Nov 2026 05:00:00 -0500",
-        "description": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s."
-      },
-      {
-        "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
-        "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
-        "pubDate": "Fri, 27 Nov 2026 05:00:00 -0500",
-        "description": "Here&apos;s something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You&apos;ll learn simple changes to keep your min"
       }
     ],
     "Canada": []
