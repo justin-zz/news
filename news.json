@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:30:05.922Z",
+  "updated": "2026-11-29T02:33:52.964Z",
   "world": [
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -95,6 +95,18 @@
   "regions": {
     "US": [
       {
+        "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+        "pubDate": "Sat, 28 Nov 2026 21:03:19 -0500",
+        "description": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC."
+      },
+      {
+        "title": "After historic Macy&apos;s Parade postponement, marching bands fundraise to stay in New York",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+        "pubDate": "Sat, 28 Nov 2026 17:30:32 -0500",
+        "description": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform."
+      },
+      {
         "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
         "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
         "pubDate": "Sat, 28 Nov 2026 12:32:26 -0500",
@@ -141,18 +153,6 @@
         "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
         "pubDate": "Fri, 27 Nov 2026 06:49:50 -0500",
         "description": "The case has become one of the most prominent in France&apos;s reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts."
-      },
-      {
-        "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-        "link": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-        "pubDate": "Fri, 27 Nov 2026 05:59:36 -0500",
-        "description": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold t"
-      },
-      {
-        "title": "Can luxury save Macy&apos;s?",
-        "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-        "pubDate": "Fri, 27 Nov 2026 05:01:00 -0500",
-        "description": "This week&apos;s celebration of Macy&apos;s 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end d"
       }
     ],
     "Canada": []
