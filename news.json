@@ -1,35 +1,59 @@
 {
-  "updated": "2026-12-04T08:51:07.830Z",
+  "updated": "2026-12-04T17:41:23.159Z",
   "world": [
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 15:41:38 GMT",
+      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 16:09:39 GMT",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 04 Dec 2026 04:38:48 GMT",
-      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
+      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death."
     },
     {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 17:30:48 GMT",
+      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+    },
+    {
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 07:12:22 GMT",
-      "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+      "pubDate": "Fri, 04 Dec 2026 12:00:42 GMT",
+      "description": "There has been a backlash against extending the TV licence to cover streaming services."
     },
     {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 04:22:31 GMT",
-      "description": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 17:01:21 GMT",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
     },
     {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 01:41:18 GMT",
-      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 14:55:25 GMT",
+      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
+    },
+    {
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 14:05:34 GMT",
+      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
+    },
+    {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 14:59:42 GMT",
+      "description": "Economists had expected the economy to add 90,000 in the month."
     },
     {
       "title": "Number of billionaires hits record high, banking giant says",
@@ -38,121 +62,97 @@
       "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
     },
     {
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 00:19:25 GMT",
-      "description": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles."
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 09:59:28 GMT",
+      "description": "Economic and educational opportunities remain key drivers of migration in several African countries."
     },
     {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 18:53:03 GMT",
-      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 13:37:02 GMT",
+      "description": "A total of 130 children's bodies have now been found since the operation started in July 2025."
     },
     {
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 19:10:57 GMT",
-      "description": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
+      "title": "Wall Street to launch all-night share trading",
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 13:26:00 GMT",
+      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 22:21:29 GMT",
-      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 16:52:39 GMT",
+      "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco."
     },
     {
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 13:51:18 GMT",
-      "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
-    },
-    {
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 05:10:30 GMT",
-      "description": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices."
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 14:55:41 GMT",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
-    },
-    {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 16:46:35 GMT",
-      "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
-    },
-    {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 01:41:18 GMT",
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
     }
   ],
   "regions": {
     "US": [
       {
-        "title": "Head of Nobel Peace Prize committee won&apos;t get second term in rare move",
-        "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-        "pubDate": "Fri, 04 Dec 2026 02:12:34 -0500",
-        "description": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world&apos;s most pr"
+        "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+        "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+        "pubDate": "Fri, 04 Dec 2026 11:21:45 -0500",
+        "description": "&quot;If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,&quot; said a Foreign Ministry spokesperso"
       },
       {
-        "title": "Edmundo González, Venezuela&apos;s election winner, returns from exile in Spain",
-        "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-        "pubDate": "Fri, 04 Dec 2026 01:32:22 -0500",
-        "description": "González, the retired ambassador widely recognized as the winner of Venezuela&apos;s last presidential election, returned from exile Thursday, more than two years after he left the country to avoid ar"
+        "title": "Remembering Oscar-winning actor Michael Caine",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+        "pubDate": "Fri, 04 Dec 2026 10:33:28 -0500",
+        "description": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including &lt;em&gt;Alfie, The Ipcress File&lt;/em&gt; and &lt;em&gt;The Dark Knight &lt;/em&gt;Batman films.&"
       },
       {
-        "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-        "pubDate": "Thu, 03 Dec 2026 16:55:01 -0500",
-        "description": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines."
+        "title": "East Potomac&apos;s future is unclear. Golfers keep showing up, with tees and trash bags",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+        "pubDate": "Fri, 04 Dec 2026 09:25:02 -0500",
+        "description": "East Potomac Park in D.C. is open under a judge&apos;s order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park."
       },
       {
-        "title": "What we learned from Nvidia CEO Jensen Huang&apos;s Senate testimony",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-        "pubDate": "Thu, 03 Dec 2026 14:17:02 -0500",
-        "description": "Huang acknowledged for the first time that Nvidia&apos;s advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence"
+        "title": "How confidence hurts you (in sports betting)",
+        "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+        "pubDate": "Fri, 04 Dec 2026 07:00:00 -0500",
+        "description": "Sports gamblers already think they&apos;re making more money on average than they are. But a study shows this type of bet is particularly costly."
       },
       {
-        "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-        "pubDate": "Thu, 03 Dec 2026 12:48:17 -0500",
-        "description": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture&apos;s third director."
+        "title": "Sen. Van Hollen on Nvidia scandal: &apos;Howard Lutnick is right at the middle of this&apos;",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+        "pubDate": "Fri, 04 Dec 2026 06:42:37 -0500",
+        "description": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and &quot;did nothing about it.&quot;"
       },
       {
-        "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-        "pubDate": "Thu, 03 Dec 2026 12:34:54 -0500",
-        "description": "Bahrain&apos;s fort, known as Qal&apos;at al-Bahrain, represents what UNESCO calls an &quot;exceptional example&quot; of nearly 4,500 years of continuous occupation."
+        "title": "Senators call for subpoenas of Nvidia&apos;s board. And, Gulf war could expand after recent strikes",
+        "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "pubDate": "Fri, 04 Dec 2026 06:40:42 -0500",
+        "description": "Unsatisfied with Nvidia CEO Jensen Huang&apos;s testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed."
       },
       {
-        "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
-        "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
-        "pubDate": "Thu, 03 Dec 2026 11:20:55 -0500",
-        "description": "Kennedy was the critically revered author of two dozen plays, including &lt;em&gt;Funnyhouse of a Negro. &lt;/em&gt;She wrote with a lyrical quality that dove deep into the subconscious underpinnings "
+        "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+        "pubDate": "Fri, 04 Dec 2026 05:58:32 -0500",
+        "description": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?"
       },
       {
-        "title": "There&apos;s a better way to FaceTime with your grandkids",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-        "pubDate": "Thu, 03 Dec 2026 10:28:16 -0500",
-        "description": "Video chatting with little kids can be chaotic for everyone involved. Here&apos;s how to make it a more pleasant and meaningful experience."
+        "title": "What has an AI company done now?! The quiz has the answer",
+        "link": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+        "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500",
+        "description": "Plus: deaths, airports, baseball and more!"
       },
       {
-        "title": "India&apos;s parliament expansion draws scrutiny over gerrymandering, Modi gains",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-        "pubDate": "Thu, 03 Dec 2026 09:26:00 -0500",
-        "description": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi&apos;s strongholds, despite government assurances of"
+        "title": "AI agents can save you money — but this is what you have to give up",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+        "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500",
+        "description": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data."
       },
       {
-        "title": "SCOTUS skeptical in gun case. And, Nolan Wells&apos; parents discuss fight for answers",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-        "pubDate": "Thu, 03 Dec 2026 07:24:02 -0500",
-        "description": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells&apos; parents sit down for an interview with "
+        "title": "They left Iraq for a better life. They died on the front lines of Russia&apos;s war",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+        "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500",
+        "description": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia&apos;s war on Ukraine."
       }
     ],
     "Canada": []
