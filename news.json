@@ -1,29 +1,65 @@
 {
-  "updated": "2026-12-03T15:34:15.446Z",
+  "updated": "2026-12-04T08:51:07.830Z",
   "world": [
     {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 14:55:41 GMT",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
+      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
     },
     {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 04:38:48 GMT",
+      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
+    },
+    {
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 07:12:22 GMT",
+      "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+    },
+    {
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 04:22:31 GMT",
+      "description": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+    },
+    {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 01:41:18 GMT",
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 01:51:56 GMT",
+      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
+    },
+    {
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 00:19:25 GMT",
+      "description": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles."
+    },
+    {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 18:53:03 GMT",
+      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 19:10:57 GMT",
+      "description": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
     },
     {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 15:10:27 GMT",
+      "pubDate": "Thu, 03 Dec 2026 22:21:29 GMT",
       "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
-    },
-    {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 07:16:28 GMT",
-      "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
     },
     {
       "title": "Race to form new Israeli governing coalition hit by ultimatum",
@@ -32,68 +68,80 @@
       "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
     },
     {
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-      "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 10:41:17 GMT",
-      "description": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades."
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 05:10:30 GMT",
+      "description": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices."
     },
     {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 15:17:53 GMT",
-      "description": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence."
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 14:55:41 GMT",
+      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
     },
     {
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 14:20:47 GMT",
-      "description": "Parliament also raised concern about the risk of counterfeit and substandard goods."
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 16:46:35 GMT",
+      "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
     },
     {
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 09:28:18 GMT",
-      "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo."
-    },
-    {
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 12:44:57 GMT",
-      "description": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024."
-    },
-    {
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 13:56:25 GMT",
-      "description": "Botswana is home to the world's largest elephant population, with more than 130,000 animals."
-    },
-    {
-      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 08:10:06 GMT",
-      "description": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed."
-    },
-    {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 02 Dec 2026 23:41:16 GMT",
-      "description": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
-    },
-    {
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 03:46:06 GMT",
-      "description": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport."
-    },
-    {
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 02 Dec 2026 10:18:44 GMT",
-      "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 09:49:12 GMT",
+      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Head of Nobel Peace Prize committee won&apos;t get second term in rare move",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+        "pubDate": "Fri, 04 Dec 2026 02:12:34 -0500",
+        "description": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world&apos;s most pr"
+      },
+      {
+        "title": "Edmundo González, Venezuela&apos;s election winner, returns from exile in Spain",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+        "pubDate": "Fri, 04 Dec 2026 01:32:22 -0500",
+        "description": "González, the retired ambassador widely recognized as the winner of Venezuela&apos;s last presidential election, returned from exile Thursday, more than two years after he left the country to avoid ar"
+      },
+      {
+        "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+        "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+        "pubDate": "Thu, 03 Dec 2026 16:55:01 -0500",
+        "description": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines."
+      },
+      {
+        "title": "What we learned from Nvidia CEO Jensen Huang&apos;s Senate testimony",
+        "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+        "pubDate": "Thu, 03 Dec 2026 14:17:02 -0500",
+        "description": "Huang acknowledged for the first time that Nvidia&apos;s advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence"
+      },
+      {
+        "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+        "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+        "pubDate": "Thu, 03 Dec 2026 12:48:17 -0500",
+        "description": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture&apos;s third director."
+      },
+      {
+        "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+        "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+        "pubDate": "Thu, 03 Dec 2026 12:34:54 -0500",
+        "description": "Bahrain&apos;s fort, known as Qal&apos;at al-Bahrain, represents what UNESCO calls an &quot;exceptional example&quot; of nearly 4,500 years of continuous occupation."
+      },
+      {
+        "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
+        "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+        "pubDate": "Thu, 03 Dec 2026 11:20:55 -0500",
+        "description": "Kennedy was the critically revered author of two dozen plays, including &lt;em&gt;Funnyhouse of a Negro. &lt;/em&gt;She wrote with a lyrical quality that dove deep into the subconscious underpinnings "
+      },
+      {
+        "title": "There&apos;s a better way to FaceTime with your grandkids",
+        "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+        "pubDate": "Thu, 03 Dec 2026 10:28:16 -0500",
+        "description": "Video chatting with little kids can be chaotic for everyone involved. Here&apos;s how to make it a more pleasant and meaningful experience."
+      },
       {
         "title": "India&apos;s parliament expansion draws scrutiny over gerrymandering, Modi gains",
         "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
@@ -105,54 +153,6 @@
         "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
         "pubDate": "Thu, 03 Dec 2026 07:24:02 -0500",
         "description": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells&apos; parents sit down for an interview with "
-      },
-      {
-        "title": "Ready to find a new life purpose? Here&apos;s a tool to map your next chapter",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
-        "pubDate": "Thu, 03 Dec 2026 07:01:00 -0500",
-        "description": "If you&apos;re looking for a new direction in midlife, try this no-pressure approach to finding your passion."
-      },
-      {
-        "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-        "pubDate": "Thu, 03 Dec 2026 05:00:00 -0500",
-        "description": "People who say they were harmed by President Trump&apos;s immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government."
-      },
-      {
-        "title": "WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-        "pubDate": "Thu, 03 Dec 2026 05:00:00 -0500",
-        "description": "The CEO is facing questions over how his company&apos;s advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligenc"
-      },
-      {
-        "title": "&apos;Crazy&apos; November record heat hit levels not expected until the 2030s",
-        "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-        "pubDate": "Thu, 03 Dec 2026 01:55:46 -0500",
-        "description": "Earth&apos;s average temperature for November soared to a level of warmth many climate models didn&apos;t expect for seven or eight more years. Scientists called the readings &quot;horrifying,&quot; &"
-      },
-      {
-        "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-        "pubDate": "Thu, 03 Dec 2026 01:42:51 -0500",
-        "description": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country&apos;s severe economic crisis."
-      },
-      {
-        "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-        "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-        "pubDate": "Wed, 02 Dec 2026 23:32:36 -0500",
-        "description": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals."
-      },
-      {
-        "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-        "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-        "pubDate": "Wed, 02 Dec 2026 18:53:57 -0500",
-        "description": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons."
-      },
-      {
-        "title": "&apos;No parent should have to fight this hard&apos; says Nolan Wells&apos; mother",
-        "link": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-        "pubDate": "Wed, 02 Dec 2026 17:32:14 -0500",
-        "description": "Nolan Wells&apos; parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers"
       }
     ],
     "Canada": []
