@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-05T17:42:50.467Z",
+  "updated": "2026-12-05T23:46:50.663Z",
   "world": [
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 17:18:22 GMT",
+      "pubDate": "Sat, 05 Dec 2026 23:09:51 GMT",
       "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
@@ -14,10 +20,34 @@
       "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 12:28:39 GMT",
+      "pubDate": "Sat, 05 Dec 2026 19:04:15 GMT",
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 18:55:01 GMT",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 16:59:38 GMT",
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 20:16:36 GMT",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
     },
     {
       "title": "Highway tunnel fire in China kills 26, state media reports",
@@ -26,22 +56,16 @@
       "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 15:55:50 GMT",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT",
       "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 10:59:40 GMT",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-    },
-    {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 08:54:40 GMT",
-      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
     },
     {
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
@@ -50,50 +74,50 @@
       "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
     },
     {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 15:11:37 GMT",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 22:59:01 GMT",
+      "description": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say."
     },
     {
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 15:55:50 GMT",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
+      "title": "Meet the face behind a viral AI chatbot",
+      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 06:56:25 GMT",
+      "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
     },
     {
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 01:42:21 GMT",
-      "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
-    },
-    {
-      "title": "Trump renames California forest after John Wayne",
-      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 16:59:38 GMT",
-      "description": "Trump's  announcement that the San Bernardino National Forest will now be  John Wayne National Forest comes after the actor's name was stripped from an airport."
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 02:08:26 GMT",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 02:34:15 GMT",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 01:32:05 GMT",
-      "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 14:19:25 GMT",
+      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Young Nigerians going off campus and getting online as social media industry booms",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+        "pubDate": "Sat, 05 Dec 2026 17:48:43 -0500",
+        "description": "As Nigeria&apos;s creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education."
+      },
+      {
+        "title": "What you need to know about new White House press secretary Mike Waltz",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+        "pubDate": "Sat, 05 Dec 2026 17:01:00 -0500",
+        "description": "President Trump tapped the U.N. ambassador to fill a role that&apos;s been largely vacant since the summer. Waltz left his national security adviser post last year after the &quot;Signalgate&quot; sca"
+      },
+      {
+        "title": "&apos;I am certainly not a hero.&apos; Luigi Mangione pens apology letter ahead of sentencing",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+        "pubDate": "Sat, 05 Dec 2026 14:27:13 -0500",
+        "description": "In a court filing Saturday, Mangione said any admiration toward him is &quot;unwarranted and misplaced.&quot; His lawyers are requesting a sentence of less than 25 years."
+      },
+      {
+        "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+        "pubDate": "Sat, 05 Dec 2026 13:25:34 -0500",
+        "description": "The&lt;strong&gt; &lt;/strong&gt;influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction."
+      },
       {
         "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
         "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
@@ -129,30 +153,6 @@
         "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
         "pubDate": "Sat, 05 Dec 2026 05:00:00 -0500",
         "description": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration&apos;s rapid deportation of migrants to countries where they have no ties."
-      },
-      {
-        "title": "&apos;This is an emergency.&apos; Cities brace for Medicaid cuts with disaster plans",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-        "pubDate": "Sat, 05 Dec 2026 05:00:00 -0500",
-        "description": "&quot;Incident command&quot; protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage"
-      },
-      {
-        "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-        "pubDate": "Sat, 05 Dec 2026 05:00:00 -0500",
-        "description": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs."
-      },
-      {
-        "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-        "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-        "pubDate": "Sat, 05 Dec 2026 00:33:26 -0500",
-        "description": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the"
-      },
-      {
-        "title": "Nvidia&apos;s Huang said &apos;I do not recall&apos; 138 times when questioned by the House",
-        "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-        "pubDate": "Fri, 04 Dec 2026 22:49:54 -0500",
-        "description": "U.S. House lawmakers released a 253-page transcript from Jensen Huang&apos;s nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing."
       }
     ],
     "Canada": []
