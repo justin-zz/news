@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:46:50.663Z",
+  "updated": "2026-12-06T05:37:53.528Z",
   "world": [
     {
       "title": "US military executes Fort Hood attacker by firing squad",
@@ -8,9 +8,15 @@
       "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
     },
     {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 03:04:45 GMT",
+      "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+    },
+    {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 23:09:51 GMT",
+      "pubDate": "Sun, 06 Dec 2026 03:21:21 GMT",
       "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
@@ -20,7 +26,7 @@
       "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT",
       "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
@@ -32,7 +38,7 @@
       "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 18:55:01 GMT",
       "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
@@ -84,16 +90,16 @@
       "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 06:56:25 GMT",
       "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
-    },
-    {
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 14:19:25 GMT",
-      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+        "pubDate": "Sat, 05 Dec 2026 19:28:49 -0500",
+        "description": "President Trump called the decision to remove the movie&apos;s star name from the Orange County airport &quot;terrible.&quot;"
+      },
       {
         "title": "Young Nigerians going off campus and getting online as social media industry booms",
         "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
         "pubDate": "Sat, 05 Dec 2026 05:02:00 -0500",
         "description": "David Burton started a program to help people become better neighbors. His hot take? We don&apos;t need more &quot;good&quot; neighbors. We need engaged ones."
-      },
-      {
-        "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-        "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-        "pubDate": "Sat, 05 Dec 2026 05:00:00 -0500",
-        "description": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration&apos;s rapid deportation of migrants to countries where they have no ties."
       }
     ],
     "Canada": []
