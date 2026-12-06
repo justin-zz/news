@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-06T05:37:53.528Z",
+  "updated": "2026-12-06T15:09:07.975Z",
   "world": [
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 10:51:18 GMT",
+      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+    },
     {
       "title": "US military executes Fort Hood attacker by firing squad",
       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
@@ -10,8 +22,26 @@
     {
       "title": "Surfer dies in shark attack in eastern Australia",
       "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 06 Dec 2026 03:04:45 GMT",
-      "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+      "pubDate": "Sun, 06 Dec 2026 13:24:41 GMT",
+      "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report."
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 08:58:29 GMT",
+      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic."
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 12:09:52 GMT",
+      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine."
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -24,12 +54,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 10:04:08 GMT",
       "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
-    },
-    {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 20:46:13 GMT",
-      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -66,34 +90,58 @@
       "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 15:55:50 GMT",
       "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 03:48:08 GMT",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
-    },
-    {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 03:44:06 GMT",
-      "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
-    },
-    {
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 22:59:01 GMT",
-      "description": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say."
-    },
-    {
-      "title": "Meet the face behind a viral AI chatbot",
-      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 06:56:25 GMT",
-      "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "pubDate": "Sun, 06 Dec 2026 09:55:35 -0500",
+        "description": "The strike comes as the Trump administration&apos;s Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+      },
+      {
+        "title": "California could be the first state to require standards for powerful AI models",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+        "pubDate": "Sun, 06 Dec 2026 07:38:44 -0500",
+        "description": "California lawmakers passed a bill that seeks to prevent AI-induced &quot;catastrophes.&quot; Companies that build large AI models would be required to test their products to make sure they don&apos;t"
+      },
+      {
+        "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+        "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+        "pubDate": "Sun, 06 Dec 2026 07:25:35 -0500",
+        "description": "Schumer told The New York Times it was &quot;time to pass the torch&quot; to the next generation."
+      },
+      {
+        "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+        "pubDate": "Sun, 06 Dec 2026 07:00:00 -0500",
+        "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It&apos;s a long way from being used in humans, but there&apos;s value in looking for antivirals in"
+      },
+      {
+        "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+        "pubDate": "Sun, 06 Dec 2026 05:00:00 -0500",
+        "description": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
+      },
+      {
+        "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+        "pubDate": "Sun, 06 Dec 2026 05:00:00 -0500",
+        "description": "It&apos;s called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled."
+      },
+      {
+        "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+        "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+        "pubDate": "Sun, 06 Dec 2026 04:20:25 -0500",
+        "description": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus"
+      },
+      {
+        "title": "Canada&apos;s Barrick suspends Pakistan mining operations after militants kill 8",
+        "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+        "pubDate": "Sun, 06 Dec 2026 03:53:14 -0500",
+        "description": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans"
+      },
       {
         "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
         "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
@@ -105,54 +153,6 @@
         "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
         "pubDate": "Sat, 05 Dec 2026 17:48:43 -0500",
         "description": "As Nigeria&apos;s creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education."
-      },
-      {
-        "title": "What you need to know about new White House press secretary Mike Waltz",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-        "pubDate": "Sat, 05 Dec 2026 17:01:00 -0500",
-        "description": "President Trump tapped the U.N. ambassador to fill a role that&apos;s been largely vacant since the summer. Waltz left his national security adviser post last year after the &quot;Signalgate&quot; sca"
-      },
-      {
-        "title": "&apos;I am certainly not a hero.&apos; Luigi Mangione pens apology letter ahead of sentencing",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-        "pubDate": "Sat, 05 Dec 2026 14:27:13 -0500",
-        "description": "In a court filing Saturday, Mangione said any admiration toward him is &quot;unwarranted and misplaced.&quot; His lawyers are requesting a sentence of less than 25 years."
-      },
-      {
-        "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-        "pubDate": "Sat, 05 Dec 2026 13:25:34 -0500",
-        "description": "The&lt;strong&gt; &lt;/strong&gt;influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction."
-      },
-      {
-        "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-        "pubDate": "Sat, 05 Dec 2026 09:22:41 -0500",
-        "description": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
-      },
-      {
-        "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-        "pubDate": "Sat, 05 Dec 2026 07:39:58 -0500",
-        "description": "NPR&apos;s Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues."
-      },
-      {
-        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-        "pubDate": "Sat, 05 Dec 2026 07:00:00 -0500",
-        "description": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing."
-      },
-      {
-        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-        "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-        "pubDate": "Sat, 05 Dec 2026 05:43:08 -0500",
-        "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, "
-      },
-      {
-        "title": "What an expert in good neighboring wishes you&apos;d do for the folks next door",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-        "pubDate": "Sat, 05 Dec 2026 05:02:00 -0500",
-        "description": "David Burton started a program to help people become better neighbors. His hot take? We don&apos;t need more &quot;good&quot; neighbors. We need engaged ones."
       }
     ],
     "Canada": []
