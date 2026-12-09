@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-09T01:22:51.580Z",
+  "updated": "2026-12-09T13:12:03.883Z",
   "world": [
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 17:47:05 GMT",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 12:49:43 GMT",
+      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 10:33:42 GMT",
+      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+    },
+    {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 10:23:58 GMT",
+      "description": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider."
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 13:08:04 GMT",
+      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 05:54:58 GMT",
+      "description": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
     },
     {
       "title": "Far right takes power in German state for first time since World War Two",
@@ -20,10 +44,22 @@
       "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
     },
     {
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 11:01:36 GMT",
+      "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
+    },
+    {
       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
       "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 08 Dec 2026 19:15:56 GMT",
       "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
     },
     {
       "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
@@ -40,7 +76,7 @@
     {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 19:31:06 GMT",
+      "pubDate": "Wed, 09 Dec 2026 02:54:35 GMT",
       "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
     },
     {
@@ -54,105 +90,69 @@
       "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 08 Dec 2026 16:42:33 GMT",
       "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru."
-    },
-    {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 05:53:15 GMT",
-      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
-    },
-    {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 12:18:11 GMT",
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-    },
-    {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 21:42:06 GMT",
-      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
-    },
-    {
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 08:09:19 GMT",
-      "description": "Officials are examining historic records and consulting traditional leaders to identify the remains."
-    },
-    {
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 02:28:45 GMT",
-      "description": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80."
-    },
-    {
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 08 Dec 2026 09:21:13 GMT",
-      "description": "The court found the Kenyan government in breach of public participation and data protection rules."
     }
   ],
   "regions": {
     "US": [
       {
-        "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-        "pubDate": "Tue, 08 Dec 2026 20:05:27 -0500",
-        "description": "Despite internal warnings, the company failed to alert the authorities to the shooter&apos;s plans, according to new court filings that quote chats between the chatbot and the alleged shooter."
+        "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+        "pubDate": "Wed, 09 Dec 2026 08:00:00 -0500",
+        "description": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries."
       },
       {
-        "title": "It&apos;s the first study to gauge what actually happened with HIV deaths after USAID cuts",
-        "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-        "pubDate": "Tue, 08 Dec 2026 19:00:54 -0500",
-        "description": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here&apos;s what they found."
+        "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+        "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+        "pubDate": "Wed, 09 Dec 2026 07:10:33 -0500",
+        "description": "The White House says judges shouldn&apos;t have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China."
       },
       {
-        "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-        "pubDate": "Tue, 08 Dec 2026 17:56:49 -0500",
-        "description": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day."
+        "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+        "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you&apos;re managing your costs and options this year."
       },
       {
-        "title": "&apos;NAZA&apos; filmmakers expose Israeli military&apos;s killing of civilians in Gaza",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-        "pubDate": "Tue, 08 Dec 2026 15:34:56 -0500",
-        "description": "&quot;NAZA&quot; is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped &quot;normalize&quot; the killing of civilians in "
+        "title": "As prices for new drugs soar, patients face tough choices",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "A pancreatic cancer pill that extends patients&apos; lives costs nearly half a million dollars a year. And that&apos;s just the latest example. Where do these eye-popping prices leave patients?"
       },
       {
-        "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-        "pubDate": "Tue, 08 Dec 2026 14:00:00 -0500",
-        "description": "This year&apos;s Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal fu"
+        "title": "Thousands &apos;sleep out&apos; in solidarity with homeless this year",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to criminalize homelessness."
       },
       {
-        "title": "Trump&apos;s EEOC overturns 1966 rule requiring companies to report workers&apos; race and sex",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-        "pubDate": "Tue, 08 Dec 2026 13:31:00 -0500",
-        "description": "For six decades, the Equal Employment Opportunity Commission used employers&apos; demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection."
+        "title": "Syrians celebrate the anniversary of the fall of a dictator",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary"
       },
       {
-        "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-        "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-        "pubDate": "Tue, 08 Dec 2026 10:48:09 -0500",
-        "description": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people&apos;s patience."
+        "title": "Legal and media coalition urges courts for access to denaturalization records",
+        "link": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help."
       },
       {
-        "title": "Chinese chef&apos;s U.S. death sparks outrage in China as Asian stars pay tribute",
-        "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-        "pubDate": "Tue, 08 Dec 2026 08:59:29 -0500",
-        "description": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father."
+        "title": "The best games of 2026, picked by NPR&apos;s staff",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6&apos;s titanic release."
       },
       {
-        "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-        "pubDate": "Tue, 08 Dec 2026 08:58:43 -0500",
-        "description": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028."
+        "title": "&apos;We are outside of society,&apos; says deportee as U.S. Supreme Court weighs Trump policy",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+        "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "description": "The Supreme Court will weigh the legality of the Trump administration&apos;s policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse."
       },
       {
-        "title": "A far-right party will lead a German state for the first time since the Nazi era",
-        "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-        "pubDate": "Tue, 08 Dec 2026 07:29:28 -0500",
-        "description": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany&apos;s Ulrich Siegmund won as governor of Saxony-Anhalt. Germany&apos;s chancellor called"
+        "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+        "pubDate": "Wed, 09 Dec 2026 03:40:12 -0500",
+        "description": "An aerial attack struck one of the Saudi capital&apos;s most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building&apos;s owner."
       }
     ],
     "Canada": []
