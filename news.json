@@ -1,29 +1,77 @@
 {
-  "updated": "2026-12-10T19:58:47.754Z",
+  "updated": "2026-12-11T10:03:30.658Z",
   "world": [
     {
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 19:23:11 GMT",
-      "description": "Nine people were still missing following the attack on Wednesday, local authorities said."
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 09:53:07 GMT",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
     },
     {
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 19:28:58 GMT",
-      "description": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\"."
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 00:12:22 GMT",
+      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+    },
+    {
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 00:42:04 GMT",
+      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
+    },
+    {
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 23:43:05 GMT",
+      "description": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 04:17:38 GMT",
+      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+    },
+    {
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 02:42:20 GMT",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
     },
     {
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
       "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 10 Dec 2026 18:01:01 GMT",
-      "description": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US."
+      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
+    },
+    {
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 21:05:53 GMT",
+      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
     },
     {
       "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
       "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 10 Dec 2026 15:21:37 GMT",
       "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
+    },
+    {
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 03:11:04 GMT",
+      "description": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
+    },
+    {
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 19:28:58 GMT",
+      "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
+    },
+    {
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 19:23:11 GMT",
+      "description": "Nine people were still missing following the attack on Wednesday, local authorities said."
     },
     {
       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
@@ -42,58 +90,34 @@
       "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 10 Dec 2026 13:44:50 GMT",
       "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
-    },
-    {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 11:25:53 GMT",
-      "description": "The airport is now warning passengers to be on alert for scam calls or emails."
-    },
-    {
-      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 23:05:22 GMT",
-      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
-    },
-    {
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 11:18:16 GMT",
-      "description": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital."
-    },
-    {
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 16:09:02 GMT",
-      "description": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 10:10:25 GMT",
-      "description": "Huang's conduct has led to several investigations into Nvidia's operations."
-    },
-    {
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 07:27:46 GMT",
-      "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
-    },
-    {
-      "title": "Elephants join search for Indian tiger on the loose for six days",
-      "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 09:53:36 GMT",
-      "description": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India."
-    },
-    {
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:25:51 GMT",
-      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Morning news brief",
+        "link": "https://www.npr.org/2026/12/11/nx-s1-6064819/morning-news-brief",
+        "pubDate": "Fri, 11 Dec 2026 04:37:17 -0500",
+        "description": "Israel has a new government with Gadi Eisenkot as prime minister, Nvidia&apos;s CEO answers lawmakers&apos; questions on China chip diversion; Dow and the tech-heavy NASDAQ fell more than 3% on Thursd"
+      },
+      {
+        "title": "A Birmingham exhibit highlights the &apos;sacred&apos; U.S. history that exists beyond museums",
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+        "pubDate": "Thu, 10 Dec 2026 17:40:57 -0500",
+        "description": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving."
+      },
+      {
+        "title": "&apos;I think I will know exactly how much I&apos;m ready&apos;: Diane Rehm on choosing physician-assisted death",
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+        "pubDate": "Thu, 10 Dec 2026 17:00:00 -0500",
+        "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself."
+      },
+      {
+        "title": "Lawmakers call Nvidia scandal &apos;a counterintelligence catastrophe&apos; after hearing",
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+        "pubDate": "Thu, 10 Dec 2026 15:19:00 -0500",
+        "description": "House Intelligence Committee members said CEO Jensen Huang&apos;s latest testimony left them with more questions than answers about his company&apos;s security and compliance practices."
+      },
       {
         "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
         "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
@@ -129,30 +153,6 @@
         "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
         "pubDate": "Thu, 10 Dec 2026 09:13:46 -0500",
         "description": "Nvidia&apos;s embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee."
-      },
-      {
-        "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-        "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-        "pubDate": "Thu, 10 Dec 2026 08:40:28 -0500",
-        "description": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department."
-      },
-      {
-        "title": "Putin boasts about Russia&apos;s position in Ukraine, nuclear arsenal in year-end news conference",
-        "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-        "pubDate": "Thu, 10 Dec 2026 08:18:59 -0500",
-        "description": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
-      },
-      {
-        "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-        "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-        "pubDate": "Thu, 10 Dec 2026 07:19:15 -0500",
-        "description": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel&apos;s parliament is expected to approve a new gover"
-      },
-      {
-        "title": "This California city already had a soda tax. Voters just agreed to double it",
-        "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-        "pubDate": "Thu, 10 Dec 2026 05:00:00 -0500",
-        "description": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks."
       }
     ],
     "Canada": []
