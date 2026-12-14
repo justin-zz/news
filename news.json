@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-13T23:58:52.304Z",
+  "updated": "2026-12-14T13:31:21.611Z",
   "world": [
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 09:43:56 GMT",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+    },
+    {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 11:03:53 GMT",
+      "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+    },
+    {
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 09:15:49 GMT",
+      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+    },
+    {
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 06:57:45 GMT",
+      "description": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
+    },
+    {
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 10:00:36 GMT",
+      "description": "Violence has also raised concerns ahead of the January 2027 presidential election."
+    },
+    {
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 12:38:03 GMT",
+      "description": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week."
+    },
+    {
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 12:36:25 GMT",
+      "description": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
+    },
+    {
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 10:55:44 GMT",
+      "description": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis."
+    },
+    {
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 05:17:58 GMT",
+      "description": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday."
+    },
+    {
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 07:54:07 GMT",
+      "description": "IndiGo said its systems had been restored and operations were returning to normal."
+    },
     {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss",
@@ -8,40 +68,16 @@
       "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 10:38:08 GMT",
-      "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes."
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 05:18:43 GMT",
+      "description": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world."
     },
     {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 19:02:42 GMT",
-      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
-    },
-    {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 11:33:40 GMT",
-      "description": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
-    },
-    {
-      "title": "TV actor Lee Majors dies aged 87",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 16:43:12 GMT",
-      "description": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man."
-    },
-    {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 03:36:30 GMT",
-      "description": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal."
-    },
-    {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 19:22:18 GMT",
-      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 13 Dec 2026 18:45:13 GMT",
+      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"."
     },
     {
       "title": "Journey drummer Deen Castronovo dies aged 62",
@@ -50,50 +86,50 @@
       "description": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona."
     },
     {
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 04:13:21 GMT",
-      "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
-    },
-    {
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 12 Dec 2026 22:59:55 GMT",
-      "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
-    },
-    {
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 13 Dec 2026 02:25:54 GMT",
-      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
-    },
-    {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 12 Dec 2026 19:03:04 GMT",
-      "description": "Bart De Wever quits after months of failed negotiations over the country's budget."
-    },
-    {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 12 Dec 2026 13:56:31 GMT",
-      "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
-    },
-    {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 12 Dec 2026 12:44:39 GMT",
-      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
-    },
-    {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 12 Dec 2026 14:21:38 GMT",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 14 Dec 2026 09:19:52 GMT",
+      "description": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Breaking with Netanyahu, Israel&apos;s new government launches Oct. 7 inquiry",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+        "pubDate": "Mon, 14 Dec 2026 07:42:40 -0500",
+        "description": "Three years after Hamas launched attacks from Gaza, Israel&apos;s new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country&apos;s intelligence failures."
+      },
+      {
+        "title": "Trump hosts G20 summit in Florida. And, White House holds a &apos;hearing&apos; for Lisa Cook",
+        "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+        "pubDate": "Mon, 14 Dec 2026 07:02:02 -0500",
+        "description": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today&apos;s hearing comes after Trump attempted to fire Cook over mortgage fraud allegation"
+      },
+      {
+        "title": "Meat grown from animal cells is showing up on menus. What is it?",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+        "pubDate": "Mon, 14 Dec 2026 05:00:00 -0500",
+        "description": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition."
+      },
+      {
+        "title": "Trump&apos;s Florida G20 summit begins Monday with some notable absences",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+        "pubDate": "Mon, 14 Dec 2026 04:03:21 -0500",
+        "description": "The Saudi Crown Prince is missing this year&apos;s summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa&apos;s President Cyril Ramaphosa."
+      },
+      {
+        "title": "Morning News Brief",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief",
+        "pubDate": "Mon, 14 Dec 2026 04:02:32 -0500",
+        "description": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual &quot;hearing&quot; to weigh charges against a sitting Fed governor"
+      },
+      {
+        "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+        "pubDate": "Mon, 14 Dec 2026 01:46:24 -0500",
+        "description": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures."
+      },
       {
         "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
         "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -117,42 +153,6 @@
         "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
         "pubDate": "Sun, 13 Dec 2026 07:45:12 -0500",
         "description": "Naomi Whitehead becomes the first American to be named the world&apos;s oldest person in over a decade."
-      },
-      {
-        "title": "Judge blocks Trump&apos;s DC golf course redo, in latest setback for the president&apos;s Washington revamp",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-        "pubDate": "Sun, 13 Dec 2026 07:04:23 -0500",
-        "description": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington&apos;s historic East Potomac Park golf course, citing recent administration actio"
-      },
-      {
-        "title": "Protest against Israel&apos;s new government leads to arrests",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-        "pubDate": "Sun, 13 Dec 2026 06:52:27 -0500",
-        "description": "Police in Israel arrested people blocking Tel Aviv&apos;s main highway during protest against Gadi Eisenkot&apos;s new government, while pro-government rally expressed relief at Benjamin Netanyahu&apo"
-      },
-      {
-        "title": "He went to buy a couch; that&apos;s when he found out he could be sent back to prison",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-        "pubDate": "Sun, 13 Dec 2026 05:00:00 -0500",
-        "description": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return."
-      },
-      {
-        "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-        "pubDate": "Sun, 13 Dec 2026 05:00:00 -0500",
-        "description": "Muhammad Bilal helps resettle people in the U.S. He doesn&apos;t let the fact that his country is banned impact how he greets newcomers. He tells them, &quot;you will have lots of opportunity.&quot;"
-      },
-      {
-        "title": "A nun accused a bishop of rape. Now she&apos;s started a clothing brand &apos;Stand By Me&apos;",
-        "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-        "pubDate": "Sun, 13 Dec 2026 05:00:00 -0500",
-        "description": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name."
-      },
-      {
-        "title": "New law bans Japanese princess from becoming empress, prompting protests",
-        "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-        "pubDate": "Sun, 13 Dec 2026 04:07:25 -0500",
-        "description": "Admirers of Japan&apos;s beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that."
       }
     ],
     "Canada": []
