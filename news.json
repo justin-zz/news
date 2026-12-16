@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T05:07:40.844Z",
+  "updated": "2026-12-16T16:11:54.665Z",
   "world": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 04:49:00 GMT",
-      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+      "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT",
+      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
     },
     {
       "title": "G20 exposes rifts between Trump and allies on Russia",
@@ -14,22 +14,58 @@
       "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 21:32:38 GMT",
-      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 15:24:44 GMT",
+      "description": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her."
     },
     {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 18:02:43 GMT",
-      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT",
+      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     },
     {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 17:02:38 GMT",
-      "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 07:38:40 GMT",
+      "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
+    },
+    {
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 13:27:46 GMT",
+      "description": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years."
+    },
+    {
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 05:41:11 GMT",
+      "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures."
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 14:08:06 GMT",
+      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
+    },
+    {
+      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 16:02:12 GMT",
+      "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
+    },
+    {
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 00:07:01 GMT",
+      "description": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests."
     },
     {
       "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
@@ -38,121 +74,85 @@
       "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices."
     },
     {
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 15 Dec 2026 17:02:38 GMT",
+      "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+    },
+    {
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 15 Dec 2026 18:22:58 GMT",
       "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
     },
     {
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 14:46:47 GMT",
-      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
-    },
-    {
       "title": "Oklahoma town reels after police force quits following violent traffic stop",
       "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 15 Dec 2026 11:00:17 GMT",
       "description": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
-    },
-    {
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 16:49:01 GMT",
-      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
-    },
-    {
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 16:49:17 GMT",
-      "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied."
-    },
-    {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 11:32:52 GMT",
-      "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
-    },
-    {
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 12:51:18 GMT",
-      "description": "Authorities say three people received minor injuries and that the airport is running as normal."
-    },
-    {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 17:32:27 GMT",
-      "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them."
-    },
-    {
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 11:29:12 GMT",
-      "description": "Global standards on aircraft accident investigations require countries to make reports public."
     }
   ],
   "regions": {
     "US": [
       {
+        "title": "Greetings from India&apos;s Himalayan village dotted with &apos;ghost houses&apos;",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+        "pubDate": "Wed, 16 Dec 2026 08:58:16 -0500",
+        "description": "In the Himalayas near India&apos;s border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them &quot;ghost houses.&quot;"
+      },
+      {
+        "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over &apos;catastrophic&apos; risks",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+        "pubDate": "Wed, 16 Dec 2026 08:00:03 -0500",
+        "description": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure."
+      },
+      {
+        "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+        "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+        "pubDate": "Wed, 16 Dec 2026 07:21:39 -0500",
+        "description": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China&apos;s president."
+      },
+      {
+        "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+        "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+        "pubDate": "Wed, 16 Dec 2026 06:00:00 -0500",
+        "description": "A sweeping study of nearly &lt;em&gt;10 million&lt;/em&gt; American founders suggests early-career experience may matter more than financing in determining who starts a successful business."
+      },
+      {
+        "title": "&apos;Screwed-up situation&apos;: Firm tied to Lutnick has secretive, Pentagon-funded customer",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+        "pubDate": "Wed, 16 Dec 2026 05:00:00 -0500",
+        "description": "With funding from Lutnick&apos;s Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top."
+      },
+      {
+        "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+        "pubDate": "Wed, 16 Dec 2026 04:09:36 -0500",
+        "description": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration&apos;s aggressive immigration crackdown in Minnesota in January."
+      },
+      {
+        "title": "Speaker Mike Johnson delivers farewell speech",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+        "pubDate": "Wed, 16 Dec 2026 04:04:12 -0500",
+        "description": "Mike Johnson delivered his final floor speech as speaker of the House, using the occasion to reflect on an extraordinary three years in which he held the role."
+      },
+      {
+        "title": "Morning news brief",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+        "pubDate": "Wed, 16 Dec 2026 04:03:06 -0500",
+        "description": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners."
+      },
+      {
+        "title": "Russia and Ukraine say they&apos;ve exchanged 500 prisoners from each side",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+        "pubDate": "Wed, 16 Dec 2026 01:48:18 -0500",
+        "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
+      },
+      {
         "title": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
         "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
         "pubDate": "Tue, 15 Dec 2026 21:03:40 -0500",
         "description": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
-      },
-      {
-        "title": "BBC lawyers to question Trump under oath next month in defamation case",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-        "pubDate": "Tue, 15 Dec 2026 17:37:17 -0500",
-        "description": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office."
-      },
-      {
-        "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-        "pubDate": "Tue, 15 Dec 2026 17:06:56 -0500",
-        "description": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn&apos;t do enough to address the longer term economic viability of Ame"
-      },
-      {
-        "title": "Saddam Hussein&apos;s interrogator reveals intimate details about the fallen dictator",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-        "pubDate": "Tue, 15 Dec 2026 14:10:20 -0500",
-        "description": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity."
-      },
-      {
-        "title": "Takeaways from the Trump-hosted G20 summit",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-        "pubDate": "Tue, 15 Dec 2026 12:01:00 -0500",
-        "description": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
-      },
-      {
-        "title": "A politician said Jesus&apos; family would be arrested by ICE.  A fierce debate ensued",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-        "pubDate": "Tue, 15 Dec 2026 11:53:24 -0500",
-        "description": "&quot;If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,&quot; said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conserv"
-      },
-      {
-        "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-        "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-        "pubDate": "Tue, 15 Dec 2026 08:58:16 -0500",
-        "description": "The explosion Sunday evening ripped through the mine in the state&apos;s Kulti area near the city of Asansol."
-      },
-      {
-        "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-        "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-        "pubDate": "Tue, 15 Dec 2026 07:31:01 -0500",
-        "description": "Trump barred South Africa&apos;s President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang J"
-      },
-      {
-        "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-        "pubDate": "Tue, 15 Dec 2026 06:11:00 -0500",
-        "description": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
-      },
-      {
-        "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-        "pubDate": "Tue, 15 Dec 2026 05:16:20 -0500",
-        "description": "Putin&apos;s rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader&apos;s defiance of international pressure to halt the fighting in Ukraine."
       }
     ],
     "Canada": []
