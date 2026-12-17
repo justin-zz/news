@@ -1,17 +1,53 @@
 {
-  "updated": "2026-12-17T03:23:38.693Z",
+  "updated": "2026-12-17T10:16:06.543Z",
   "world": [
+    {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:31:08 GMT",
+      "description": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 05:13:55 GMT",
+      "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+    },
+    {
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:22:05 GMT",
+      "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
+    },
     {
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 01:00:52 GMT",
+      "pubDate": "Thu, 17 Dec 2026 04:43:02 GMT",
       "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT",
-      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:18:13 GMT",
+      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+    },
+    {
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:33:39 GMT",
+      "description": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector."
+    },
+    {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 02:00:49 GMT",
+      "description": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
+    },
+    {
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:58:48 GMT",
+      "description": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China."
     },
     {
       "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
@@ -20,16 +56,16 @@
       "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
     },
     {
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:14:43 GMT",
+      "description": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues."
+    },
+    {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 21:50:42 GMT",
       "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
-    },
-    {
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT",
-      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
     },
     {
       "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
@@ -44,56 +80,62 @@
       "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners."
     },
     {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:46:06 GMT",
-      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT",
+      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     },
     {
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 13:27:46 GMT",
-      "description": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years."
-    },
-    {
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 05:41:11 GMT",
-      "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures."
-    },
-    {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 22:15:30 GMT",
-      "description": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
-    },
-    {
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 18:10:29 GMT",
-      "description": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing."
-    },
-    {
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:46:04 GMT",
-      "description": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter."
-    },
-    {
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:02:12 GMT",
-      "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT",
-      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "&apos;Walking soccer&apos; keeps athletes on the field into old age",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+        "pubDate": "Thu, 17 Dec 2026 05:06:00 -0500",
+        "description": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury."
+      },
+      {
+        "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+        "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "description": "Staff shortages at federal prisons are at what the employee union calls &quot;a catastrophic point.&quot; NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving c"
+      },
+      {
+        "title": "The &apos;China Shock&apos; led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+        "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "description": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today&apos;s workforce for potential AI job shocks?"
+      },
+      {
+        "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+        "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "description": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say."
+      },
+      {
+        "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+        "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "description": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor "
+      },
+      {
+        "title": "Morning news brief",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+        "pubDate": "Thu, 17 Dec 2026 04:19:04 -0500",
+        "description": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll&apos;s case."
+      },
+      {
+        "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+        "pubDate": "Thu, 17 Dec 2026 00:26:09 -0500",
+        "description": "The veto is only the president&apos;s third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes."
+      },
       {
         "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
         "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
@@ -111,48 +153,6 @@
         "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
         "pubDate": "Wed, 16 Dec 2026 17:38:59 -0500",
         "description": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela."
-      },
-      {
-        "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-        "pubDate": "Wed, 16 Dec 2026 17:01:42 -0500",
-        "description": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software."
-      },
-      {
-        "title": "Supreme Court to hear Trump&apos;s appeal of E. Jean Carroll defamation verdict",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-        "pubDate": "Wed, 16 Dec 2026 16:52:47 -0500",
-        "description": "The Supreme Court revived President Trump&apos;s challenge to a multi-million dollar jury award won by writer E. Jean Carroll."
-      },
-      {
-        "title": "&apos;Morning Edition&apos; hosts revisit their favorite interviews of 2026",
-        "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-        "pubDate": "Wed, 16 Dec 2026 15:51:51 -0500",
-        "description": "Curious what we talked about this year beyond the headlines? Here are eight &lt;em&gt;Morning Edition&lt;/em&gt; interviews worth a second listen."
-      },
-      {
-        "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-        "pubDate": "Wed, 16 Dec 2026 13:37:36 -0500",
-        "description": "When&lt;strong&gt; &lt;/strong&gt;26-year-old Carter Nelson&apos;s dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and "
-      },
-      {
-        "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-        "pubDate": "Wed, 16 Dec 2026 11:45:02 -0500",
-        "description": "&lt;em&gt;The New York Times&lt;/em&gt; Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with"
-      },
-      {
-        "title": "A new maternity billing system starts Jan. 1 and it&apos;s no bundle of joy",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-        "pubDate": "Wed, 16 Dec 2026 11:32:04 -0500",
-        "description": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs."
-      },
-      {
-        "title": "Greetings from India&apos;s Himalayan village dotted with &apos;ghost houses&apos;",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-        "pubDate": "Wed, 16 Dec 2026 08:58:16 -0500",
-        "description": "In the Himalayas near India&apos;s border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them &quot;ghost houses.&quot;"
       }
     ],
     "Canada": []
