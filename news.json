@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T23:09:24.319Z",
+  "updated": "2026-12-17T03:23:38.693Z",
   "world": [
     {
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT",
+      "pubDate": "Thu, 17 Dec 2026 01:00:52 GMT",
       "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
@@ -12,6 +12,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT",
       "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+    },
+    {
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:59:09 GMT",
+      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
     },
     {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
@@ -84,12 +90,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT",
       "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
-    },
-    {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 07:38:40 GMT",
-      "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
     }
   ],
   "regions": {
@@ -117,6 +117,12 @@
         "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
         "pubDate": "Wed, 16 Dec 2026 17:01:42 -0500",
         "description": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software."
+      },
+      {
+        "title": "Supreme Court to hear Trump&apos;s appeal of E. Jean Carroll defamation verdict",
+        "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+        "pubDate": "Wed, 16 Dec 2026 16:52:47 -0500",
+        "description": "The Supreme Court revived President Trump&apos;s challenge to a multi-million dollar jury award won by writer E. Jean Carroll."
       },
       {
         "title": "&apos;Morning Edition&apos; hosts revisit their favorite interviews of 2026",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
         "pubDate": "Wed, 16 Dec 2026 08:58:16 -0500",
         "description": "In the Himalayas near India&apos;s border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them &quot;ghost houses.&quot;"
-      },
-      {
-        "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over &apos;catastrophic&apos; risks",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-        "pubDate": "Wed, 16 Dec 2026 08:00:03 -0500",
-        "description": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure."
       }
     ],
     "Canada": []
