@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:46:22.067Z",
+  "updated": "2026-12-17T20:54:52.906Z",
   "world": [
     {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -14,16 +14,16 @@
       "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
     },
     {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 19:29:17 GMT",
+      "description": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+    },
+    {
       "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 14:55:05 GMT",
       "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
-    },
-    {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 14:03:48 GMT",
-      "description": "The social media platform said it strongly disagreed with the decision and would be appealing."
     },
     {
       "title": "Sicily to offer €500 a month to stop young people leaving",
@@ -32,16 +32,10 @@
       "description": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
     },
     {
-      "title": "First ever climate loss and damage funds handed to five countries",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
       "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
-    },
-    {
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 13:52:29 GMT",
-      "description": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash."
     },
     {
       "title": "Teacher fined for taping children's mouths in Swedish preschool class",
@@ -50,10 +44,22 @@
       "description": "The teacher was also found to have placed sticky notes on two of the children’s foreheads."
     },
     {
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 13:52:29 GMT",
+      "description": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash."
+    },
+    {
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
       "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 10:12:48 GMT",
       "description": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
+    },
+    {
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 14:03:48 GMT",
+      "description": "The social media platform said it strongly disagreed with the decision and would be appealing."
     },
     {
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
@@ -62,10 +68,10 @@
       "description": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing."
     },
     {
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
       "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 09:33:39 GMT",
-      "description": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector."
+      "pubDate": "Thu, 17 Dec 2026 17:46:04 GMT",
+      "description": "Two collapses in as many days expose long-standing challenges in the country's electricity sector."
     },
     {
       "title": "Former fighter pilot extradited from Australia to face charges in US",
@@ -84,16 +90,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 02:00:49 GMT",
       "description": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October."
-    },
-    {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:22:05 GMT",
-      "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+        "pubDate": "Thu, 17 Dec 2026 14:04:18 -0500",
+        "description": "After the president&apos;s late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers."
+      },
+      {
+        "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+        "pubDate": "Thu, 17 Dec 2026 13:25:13 -0500",
+        "description": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant&apos;s chips subverting export controls"
+      },
       {
         "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
         "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
@@ -101,7 +113,7 @@
         "description": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II."
       },
       {
-        "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+        "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
         "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
         "pubDate": "Thu, 17 Dec 2026 11:00:00 -0500",
         "description": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access. &lt;br&gt;&lt;br&gt;"
@@ -135,18 +147,6 @@
         "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
         "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
         "description": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today&apos;s workforce for potential AI job shocks?"
-      },
-      {
-        "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-        "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
-        "description": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor "
-      },
-      {
-        "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-        "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500",
-        "description": "Staff shortages at federal prisons are at what the employee union calls &quot;a catastrophic point.&quot; NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving c"
       },
       {
         "title": "&apos;Due process rights trampled&apos;: U.S. deported record number of unaccompanied kids in 2026",
