@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:41:30.182Z",
+  "updated": "2026-12-19T22:44:12.237Z",
   "world": [
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -26,12 +26,6 @@
       "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 19 Dec 2026 05:13:33 GMT",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
-    },
-    {
       "title": "US says thousands of Somali refugees could be deported",
       "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT",
@@ -50,10 +44,16 @@
       "description": "Cinemas in several Chinese cities have also pulled advance screenings."
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 19 Dec 2026 20:38:17 GMT",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 19 Dec 2026 05:13:33 GMT",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -62,22 +62,16 @@
       "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
     },
     {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
     },
     {
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 19 Dec 2026 01:13:58 GMT",
       "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
     },
     {
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -90,10 +84,28 @@
       "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 07:52:54 GMT",
       "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
+    },
+    {
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 14:21:37 GMT",
+      "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "&apos;Pack your patience,&apos; DOT says, as storms threaten holiday travel",
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+        "pubDate": "Sat, 19 Dec 2026 17:31:42 -0500",
+        "description": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday."
+      },
+      {
+        "title": "Rubio says Somali refugees are a &apos;threat,&apos; moves to deport thousands",
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+        "pubDate": "Sat, 19 Dec 2026 16:00:36 -0500",
+        "description": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation."
+      },
       {
         "title": "As in-laws take their property, these widows have no time to mourn",
         "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -141,18 +153,6 @@
         "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
         "pubDate": "Fri, 18 Dec 2026 10:26:52 -0500",
         "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
-      },
-      {
-        "title": "Whistleblower warns FAA&apos;s &apos;hasty&apos; rollout of AI tool puts flying public at risk",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-        "pubDate": "Fri, 18 Dec 2026 09:15:36 -0500",
-        "description": "A longtime air traffic controller alleges the FAA&apos;s rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress to"
-      },
-      {
-        "title": "&apos;Artificial,&apos; ChatGPT&apos;s origin story, is the year&apos;s funniest horror or scariest comedy",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-        "pubDate": "Fri, 18 Dec 2026 09:01:47 -0500",
-        "description": "Luca Guadagnino&apos;s film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone."
       }
     ],
     "Canada": []
