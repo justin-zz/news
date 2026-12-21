@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:05:35.394Z",
+  "updated": "2026-12-21T01:26:03.021Z",
   "world": [
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -10,7 +10,7 @@
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "pubDate": "Sun, 20 Dec 2026 22:19:15 GMT",
       "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
@@ -95,6 +95,12 @@
   "regions": {
     "US": [
       {
+        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "pubDate": "Sun, 20 Dec 2026 19:08:55 -0500",
+        "description": "The actor pleaded for AI guardrails on &lt;em&gt;Saturday Night Live. &lt;/em&gt;On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event."
+      },
+      {
         "title": "Struggling to restart an old habit? Sign up for Life Kit&apos;s Guide to Trying Again",
         "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
         "pubDate": "Sun, 20 Dec 2026 12:02:00 -0500",
@@ -119,16 +125,16 @@
         "description": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
       },
       {
-        "title": "What to know about Trump Accounts — and their $1,000 gift",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-        "pubDate": "Sun, 20 Dec 2026 05:00:00 -0500",
-        "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns."
-      },
-      {
         "title": "4 million Americans have no vote in Congress. Who represents them?",
         "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
         "pubDate": "Sun, 20 Dec 2026 05:00:00 -0500",
         "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress."
+      },
+      {
+        "title": "What to know about Trump Accounts — and their $1,000 gift",
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+        "pubDate": "Sun, 20 Dec 2026 05:00:00 -0500",
+        "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns."
       },
       {
         "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
         "pubDate": "Sat, 19 Dec 2026 19:38:41 -0500",
         "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
-      },
-      {
-        "title": "&apos;Pack your patience,&apos; DOT says, as storms threaten holiday travel",
-        "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-        "pubDate": "Sat, 19 Dec 2026 17:31:42 -0500",
-        "description": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday."
       }
     ],
     "Canada": []
