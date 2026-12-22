@@ -1,17 +1,83 @@
 {
-  "updated": "2026-12-22T06:29:31.737Z",
+  "updated": "2026-12-22T14:30:19.786Z",
   "world": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 01:35:15 GMT",
-      "description": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT",
+      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
     },
     {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 14:04:29 GMT",
+      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+    },
+    {
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 06:00:17 GMT",
+      "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+    },
+    {
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 14:07:48 GMT",
+      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 12:47:13 GMT",
+      "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+    },
+    {
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 11:56:42 GMT",
+      "description": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+    },
+    {
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 14:22:21 GMT",
+      "description": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+    },
+    {
+      "title": "India bans foreigners from joining anti-government protests",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 07:46:08 GMT",
+      "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+    },
+    {
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 11:40:09 GMT",
+      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+    },
+    {
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 09:11:43 GMT",
+      "description": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright."
+    },
+    {
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 21 Dec 2026 17:38:19 GMT",
+      "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge."
+    },
+    {
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 12:42:34 GMT",
+      "description": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed."
+    },
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
     },
     {
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -20,139 +86,73 @@
       "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
     },
     {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT",
-      "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
-    },
-    {
       "title": "Two polar bears killed in Iceland after rare sighting in country",
       "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Mon, 21 Dec 2026 18:58:37 GMT",
       "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-    },
-    {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 00:12:22 GMT",
-      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
-    },
-    {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT",
-      "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
-    },
-    {
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 23:02:47 GMT",
-      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks."
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
-      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 13:08:30 GMT",
-      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 13:26:08 GMT",
-      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 09:41:29 GMT",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 13:01:36 GMT",
-      "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
-    },
-    {
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 15:23:05 GMT",
-      "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
-    },
-    {
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 21 Dec 2026 12:47:35 GMT",
-      "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
     }
   ],
   "regions": {
     "US": [
       {
-        "title": "Congress just made it harder to sell Nvidia chips to China. Here&apos;s what&apos;s in the bill",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-        "pubDate": "Mon, 21 Dec 2026 17:29:58 -0500",
-        "description": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment."
+        "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+        "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+        "pubDate": "Tue, 22 Dec 2026 08:30:00 -0500",
+        "description": "Current and former officials at Commerce&apos;s Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief."
       },
       {
-        "title": "2026: The images that stayed with us",
-        "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-        "pubDate": "Mon, 21 Dec 2026 15:36:21 -0500",
-        "description": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them."
+        "title": "China warns of countermeasures if U.S. enacts Congress&apos; AI export controls",
+        "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+        "pubDate": "Tue, 22 Dec 2026 08:19:50 -0500",
+        "description": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
       },
       {
-        "title": "The lawsuits are starting. When could we see more Epstein files?",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-        "pubDate": "Mon, 21 Dec 2026 15:23:58 -0500",
-        "description": "Congress overrode Trump&apos;s veto to enact a second Epstein transparency law. That doesn&apos;t necessarily mean the Justice Department will disclose more Epstein files soon."
+        "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+        "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+        "pubDate": "Tue, 22 Dec 2026 08:13:23 -0500",
+        "description": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan"
       },
       {
-        "title": "U.S. Soccer names Roberto Martínez as head coach of the men&apos;s national team",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-        "pubDate": "Mon, 21 Dec 2026 09:02:39 -0500",
-        "description": "U.S. Soccer has announced Roberto Martínez as the next coach of the men&apos;s national team. He&apos;s taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester U"
+        "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+        "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+        "pubDate": "Tue, 22 Dec 2026 08:10:33 -0500",
+        "description": "Officials believe the hackers seek financial gain, not widespread disruption."
       },
       {
-        "title": "GOP-led Congress tackles its last priorities. And, Israel&apos;s protests turn violent",
-        "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-        "pubDate": "Mon, 21 Dec 2026 07:10:21 -0500",
-        "description": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel&apos;s new government turned violent."
+        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+        "pubDate": "Tue, 22 Dec 2026 07:20:54 -0500",
+        "description": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results."
       },
       {
-        "title": "Trump calls Taiwan chips &apos;made in China,&apos; raising U.S. policy questions",
-        "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-        "pubDate": "Mon, 21 Dec 2026 07:00:25 -0500",
-        "description": "Chinese state media sees this as aligning with Beijing&apos;s view that Taiwan is part of China. Taiwan&apos;s Foreign Ministry insists &quot;Made in Taiwan is Made in Taiwan.&quot;"
+        "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+        "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+        "pubDate": "Tue, 22 Dec 2026 07:16:06 -0500",
+        "description": "The 119th Congress, in many ways, fell short of Republicans&apos; expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families."
       },
       {
-        "title": "Doomsday prepping is having a mainstream moment. Here&apos;s why",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-        "pubDate": "Mon, 21 Dec 2026 05:00:00 -0500",
-        "description": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement."
+        "title": "How &apos;compute&apos; went from a verb to the tech industry&apos;s favorite noun",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+        "pubDate": "Tue, 22 Dec 2026 06:00:00 -0500",
+        "description": "The demand for &quot;compute&quot; — shorthand for &quot;computing power&quot; — is driving a linguistic shift from corporate boardrooms to Hollywood movies."
       },
       {
-        "title": "&apos;Monumental&apos; midterm leaves lessons, questions heading into presidential election",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-        "pubDate": "Mon, 21 Dec 2026 05:00:00 -0500",
-        "description": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest."
+        "title": "AI made 2026 stranger than science fiction. Here&apos;s why 2027 could be even weirder",
+        "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+        "pubDate": "Tue, 22 Dec 2026 06:00:00 -0500",
+        "description": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal"
       },
       {
-        "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-        "pubDate": "Mon, 21 Dec 2026 05:00:00 -0500",
-        "description": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking."
+        "title": "2028&apos;s presidential swing states could be larger after Democrats won big this year",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+        "pubDate": "Tue, 22 Dec 2026 05:00:00 -0500",
+        "description": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map."
       },
       {
-        "title": "Struggling Americans turn to &apos;buy now, pay later&apos; loans for groceries",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-        "pubDate": "Mon, 21 Dec 2026 05:00:00 -0500",
-        "description": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments."
+        "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+        "pubDate": "Tue, 22 Dec 2026 05:00:00 -0500",
+        "description": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ag"
       }
     ],
     "Canada": []
