@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-23T14:43:41.592Z",
+  "updated": "2026-12-23T20:25:27.594Z",
   "world": [
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT",
-      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 10:59:03 GMT",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 13:37:26 GMT",
+      "pubDate": "Wed, 23 Dec 2026 18:43:15 GMT",
       "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    },
+    {
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT",
+      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -32,10 +32,28 @@
       "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
     },
     {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:54:36 GMT",
+      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 15:26:37 GMT",
+      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 11:09:01 GMT",
       "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT",
+      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
     },
     {
       "title": "Dozens killed in second deadly mudslide in Peru in a week",
@@ -72,28 +90,28 @@
       "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 03:03:02 GMT",
       "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
-    },
-    {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 22:17:03 GMT",
-      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
-    },
-    {
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 16:41:08 GMT",
-      "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 20:04:03 GMT",
-      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+        "pubDate": "Wed, 23 Dec 2026 12:19:49 -0500",
+        "description": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast."
+      },
+      {
+        "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+        "pubDate": "Wed, 23 Dec 2026 10:15:40 -0500",
+        "description": "Julie K. Brown&apos;s &lt;em&gt;Miami Herald &lt;/em&gt;reporting led to Jeffrey Epstein&apos;s 2019 arrest for sex trafficking. She says Epstein&apos;s death in prison and new allegations against Pre"
+      },
+      {
+        "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+        "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+        "pubDate": "Wed, 23 Dec 2026 10:06:47 -0500",
+        "description": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of &lt;em&gt;Legs &lt;/em&gt;and&lt;em&gt; Ironweed &lt;/em&gt;said the streng"
+      },
       {
         "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
         "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -101,10 +119,16 @@
         "description": "Trump and Eisenkot say they don&apos;t plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades."
       },
       {
-        "title": "AI toys this Christmas? Not so fast, Santa. Experts say they&apos;re a bad idea",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "&lt;em&gt;A new survey finds most parents are uncomfortable with AI toys claiming to be their child&apos;s friend and confidante. Meanwhile, New York and California have already suspended sales of suc"
+        "title": "Rep. Rick Larsen on whether Democrats can stop Trump&apos;s plan to sell Red Cross HQ",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+        "pubDate": "Wed, 23 Dec 2026 06:41:43 -0500",
+        "description": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president&apos;s library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state."
+      },
+      {
+        "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+        "pubDate": "Wed, 23 Dec 2026 06:41:34 -0500",
+        "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
       },
       {
         "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
@@ -119,40 +143,16 @@
         "description": "Here&apos;s what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can&apos;t — do about it."
       },
       {
-        "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain."
-      },
-      {
-        "title": "Women are becoming grandmothers later. What that means for families",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It&apos;s happening as more families rely on grandparents to avoid expensive childcare."
-      },
-      {
         "title": "Trump has transformed government&apos;s oversight offices. Ethics groups sound the alarm",
         "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
         "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
         "description": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government."
       },
       {
-        "title": "Morning news brief",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-        "pubDate": "Wed, 23 Dec 2026 04:42:10 -0500",
-        "description": "Israel&apos;s new prime minister meets with Trump, Trump&apos;s plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
-      },
-      {
-        "title": "Former U.S. ambassador to Israel on Gadi Eisenkot&apos;s meeting with Trump",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-        "pubDate": "Wed, 23 Dec 2026 04:41:29 -0500",
-        "description": "NPR&apos;s Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday&apos;s meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago."
-      },
-      {
-        "title": "Trump says he and Israel&apos;s Eisenkot have &apos;no immediate plan&apos; for new military action against Iran",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-        "pubDate": "Wed, 23 Dec 2026 01:11:14 -0500",
-        "description": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
+        "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
+        "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain."
       }
     ],
     "Canada": []
