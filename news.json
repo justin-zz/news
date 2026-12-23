@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-22T20:39:25.207Z",
+  "updated": "2026-12-23T00:58:51.797Z",
   "world": [
     {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 19:51:49 GMT",
+      "pubDate": "Tue, 22 Dec 2026 23:41:27 GMT",
       "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
     },
     {
       "title": "What we know about Ukraine's new ballistic missile",
@@ -16,7 +22,7 @@
     {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 15:18:27 GMT",
+      "pubDate": "Tue, 22 Dec 2026 21:32:03 GMT",
       "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
     },
     {
@@ -38,9 +44,9 @@
       "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 14:07:48 GMT",
+      "pubDate": "Tue, 22 Dec 2026 22:17:03 GMT",
       "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
     },
     {
@@ -84,12 +90,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 22 Dec 2026 11:56:42 GMT",
       "description": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 17:38:10 GMT",
-      "description": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
     }
   ],
   "regions": {
