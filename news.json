@@ -1,35 +1,59 @@
 {
-  "updated": "2026-12-24T06:59:48.850Z",
+  "updated": "2026-12-24T14:45:31.266Z",
   "world": [
     {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 05:21:40 GMT",
-      "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 13:27:00 GMT",
+      "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+    },
+    {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 12:52:12 GMT",
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 12:32:00 GMT",
+      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+    },
+    {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 11:15:33 GMT",
+      "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 11:29:05 GMT",
+      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+    },
+    {
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 12:35:23 GMT",
+      "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
+      "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
+    },
+    {
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 04:06:39 GMT",
+      "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
     },
     {
       "title": "US and China agree to extend trade truce by six months",
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 04:50:47 GMT",
+      "pubDate": "Thu, 24 Dec 2026 14:25:11 GMT",
       "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 23:54:02 GMT",
-      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-    },
-    {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 01:46:12 GMT",
-      "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
-    },
-    {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 19:55:03 GMT",
-      "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
     },
     {
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -38,28 +62,10 @@
       "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
     },
     {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
-    },
-    {
       "title": "Peru landslide death toll jumps as rescue efforts continue",
       "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 03:38:18 GMT",
-      "description": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
-    },
-    {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
-      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-    },
-    {
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 04:06:39 GMT",
-      "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+      "pubDate": "Thu, 24 Dec 2026 13:07:54 GMT",
+      "description": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock."
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -74,85 +80,79 @@
       "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
     },
     {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    },
+    {
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT",
       "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 15:26:37 GMT",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 11:09:01 GMT",
-      "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
     }
   ],
   "regions": {
     "US": [
       {
-        "title": "U.S. and China agree to extend their trade truce for 6 months until July",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-        "pubDate": "Thu, 24 Dec 2026 01:33:05 -0500",
-        "description": "The world&apos;s two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China&apos;s rare earth elements that are essential to the manufacturing of products ran"
+        "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+        "pubDate": "Thu, 24 Dec 2026 09:40:34 -0500",
+        "description": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year&apos;s and Orthodox Christm"
       },
       {
-        "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-        "pubDate": "Wed, 23 Dec 2026 12:19:49 -0500",
-        "description": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what&apos;s expected to be the busiest travel day of the season."
+        "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+        "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+        "pubDate": "Thu, 24 Dec 2026 06:30:18 -0500",
+        "description": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks"
       },
       {
-        "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-        "pubDate": "Wed, 23 Dec 2026 10:15:40 -0500",
-        "description": "Julie K. Brown&apos;s &lt;em&gt;Miami Herald &lt;/em&gt;reporting led to Jeffrey Epstein&apos;s 2019 arrest for sex trafficking. She says Epstein&apos;s death in prison and new allegations against Pre"
+        "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+        "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+        "pubDate": "Thu, 24 Dec 2026 06:13:06 -0500",
+        "description": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
       },
       {
-        "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-        "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-        "pubDate": "Wed, 23 Dec 2026 10:06:47 -0500",
-        "description": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of &lt;em&gt;Legs &lt;/em&gt;and&lt;em&gt; Ironweed &lt;/em&gt;said the streng"
+        "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+        "pubDate": "Thu, 24 Dec 2026 05:01:00 -0500",
+        "description": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space co"
       },
       {
-        "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-        "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-        "pubDate": "Wed, 23 Dec 2026 07:14:37 -0500",
-        "description": "Trump and Eisenkot say they don&apos;t plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades."
+        "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "description": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and &apos;70s, including &quot;Sherry&quot; and &quot;Big Girls Don&apos;t Cry.&quot; His life inspired the Broadway hit  &lt;em&gt;Jers"
       },
       {
-        "title": "Rep. Rick Larsen on whether Democrats can stop Trump&apos;s plan to sell Red Cross HQ",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-        "pubDate": "Wed, 23 Dec 2026 06:41:43 -0500",
-        "description": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president&apos;s library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state."
+        "title": "Listen to NPR&apos;s favorite student podcasts from fourth graders",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "description": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
       },
       {
-        "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-        "pubDate": "Wed, 23 Dec 2026 06:41:34 -0500",
-        "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
+        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "description": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
       },
       {
-        "title": "Trump upended education in America. What can a new Congress do about it?",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "Here&apos;s what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can&apos;t — do about it."
+        "title": "Taliban just ousted female polio vaccinators. One woman&apos;s reaction: &apos;I wept for days&apos;",
+        "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "description": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
       },
       {
-        "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys."
+        "title": "Morning news brief",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+        "pubDate": "Thu, 24 Dec 2026 04:48:13 -0500",
+        "description": "Severe weather disrupts holiday travel across parts of the country, how Americans&apos; 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
       },
       {
-        "title": "Trump has transformed government&apos;s oversight offices. Ethics groups sound the alarm",
-        "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government."
+        "title": "A Deaf Santa helps Deaf children feel like part of their families&apos; Christmas traditions",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+        "pubDate": "Thu, 24 Dec 2026 04:47:37 -0500",
+        "description": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic."
       }
     ],
     "Canada": []
