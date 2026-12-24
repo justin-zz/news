@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-24T00:37:38.099Z",
+  "updated": "2026-12-24T06:59:48.850Z",
   "world": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 18:43:15 GMT",
-      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 05:21:40 GMT",
+      "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 04:50:47 GMT",
+      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
     },
     {
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -16,14 +22,20 @@
     {
       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 23:35:36 GMT",
+      "pubDate": "Thu, 24 Dec 2026 01:46:12 GMT",
       "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
-      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 19:55:03 GMT",
+      "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+    },
+    {
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 03:20:17 GMT",
+      "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
     },
     {
       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
@@ -32,22 +44,40 @@
       "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
     },
     {
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 03:38:18 GMT",
+      "description": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    },
+    {
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 04:06:39 GMT",
+      "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+    },
+    {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 12:36:17 GMT",
       "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT",
-      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
-    },
-    {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 16:54:36 GMT",
       "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT",
+      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -60,45 +90,21 @@
       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 11:09:01 GMT",
       "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 10:54:54 GMT",
-      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
-    },
-    {
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 10:18:51 GMT",
-      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 01:18:57 GMT",
-      "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
-    },
-    {
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 08:04:26 GMT",
-      "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT",
-      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
     }
   ],
   "regions": {
     "US": [
       {
+        "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+        "pubDate": "Thu, 24 Dec 2026 01:33:05 -0500",
+        "description": "The world&apos;s two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China&apos;s rare earth elements that are essential to the manufacturing of products ran"
+      },
+      {
         "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
         "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
         "pubDate": "Wed, 23 Dec 2026 12:19:49 -0500",
-        "description": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast."
+        "description": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what&apos;s expected to be the busiest travel day of the season."
       },
       {
         "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
         "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
         "description": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government."
-      },
-      {
-        "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain."
       }
     ],
     "Canada": []
