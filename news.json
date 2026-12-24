@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T14:45:31.266Z",
+  "updated": "2026-12-24T20:26:55.279Z",
   "world": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 13:27:00 GMT",
-      "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "pubDate": "Thu, 24 Dec 2026 17:14:35 GMT",
+      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -14,16 +14,28 @@
       "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
     },
     {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT",
+      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+    },
+    {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT",
+      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
+    },
+    {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 12:32:00 GMT",
+      "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
       "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     },
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 11:15:33 GMT",
-      "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
+      "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
     },
     {
       "title": "Australian mainland set for first white Christmas in 20 years",
@@ -36,12 +48,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 12:35:23 GMT",
       "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
-      "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
     },
     {
       "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
@@ -84,16 +90,16 @@
       "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
       "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-    },
-    {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 08:03:46 GMT",
-      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+        "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+        "pubDate": "Thu, 24 Dec 2026 14:39:49 -0500",
+        "description": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference."
+      },
       {
         "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
         "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
@@ -119,12 +125,6 @@
         "description": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space co"
       },
       {
-        "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
-        "description": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and &apos;70s, including &quot;Sherry&quot; and &quot;Big Girls Don&apos;t Cry.&quot; His life inspired the Broadway hit  &lt;em&gt;Jers"
-      },
-      {
         "title": "Listen to NPR&apos;s favorite student podcasts from fourth graders",
         "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
         "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
@@ -143,16 +143,16 @@
         "description": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
       },
       {
+        "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "description": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and &apos;70s, including &quot;Sherry&quot; and &quot;Big Girls Don&apos;t Cry.&quot; His life inspired the Broadway hit  &lt;em&gt;Jers"
+      },
+      {
         "title": "Morning news brief",
         "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
         "pubDate": "Thu, 24 Dec 2026 04:48:13 -0500",
         "description": "Severe weather disrupts holiday travel across parts of the country, how Americans&apos; 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
-      },
-      {
-        "title": "A Deaf Santa helps Deaf children feel like part of their families&apos; Christmas traditions",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
-        "pubDate": "Thu, 24 Dec 2026 04:47:37 -0500",
-        "description": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic."
       }
     ],
     "Canada": []
