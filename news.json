@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-23T20:25:27.594Z",
+  "updated": "2026-12-24T00:37:38.099Z",
   "world": [
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 23 Dec 2026 18:43:15 GMT",
       "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 23:54:02 GMT",
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 23:35:36 GMT",
+      "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -78,18 +90,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 22 Dec 2026 20:13:34 GMT",
       "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 00:23:56 GMT",
-      "description": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say."
-    },
-    {
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 03:03:02 GMT",
-      "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
     }
   ],
   "regions": {
@@ -131,16 +131,16 @@
         "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
       },
       {
-        "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "description": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys."
-      },
-      {
         "title": "Trump upended education in America. What can a new Congress do about it?",
         "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
         "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
         "description": "Here&apos;s what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can&apos;t — do about it."
+      },
+      {
+        "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+        "pubDate": "Wed, 23 Dec 2026 05:00:00 -0500",
+        "description": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys."
       },
       {
         "title": "Trump has transformed government&apos;s oversight offices. Ethics groups sound the alarm",
