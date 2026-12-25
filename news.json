@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T07:20:43.883Z",
+  "updated": "2026-12-25T14:59:07.863Z",
   "world": [
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 05:56:40 GMT",
-      "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+      "pubDate": "Fri, 25 Dec 2026 13:03:48 GMT",
+      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
     },
     {
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -14,16 +14,16 @@
       "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
     },
     {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 01:21:15 GMT",
-      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+      "title": "China warns of global economic chaos over US chip law",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 25 Dec 2026 14:01:20 GMT",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT",
-      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 25 Dec 2026 13:26:26 GMT",
+      "description": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled."
     },
     {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -38,10 +38,10 @@
       "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
     },
     {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 20:54:43 GMT",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 15:31:12 GMT",
+      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
     },
     {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -50,22 +50,34 @@
       "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
     },
     {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 20:54:43 GMT",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
+    },
+    {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
       "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     },
     {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
-      "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
-    },
-    {
       "title": "Australian mainland set for first white Christmas in 20 years",
       "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 23:45:25 GMT",
       "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
+      "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
     },
     {
       "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
@@ -78,22 +90,52 @@
       "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 04:06:39 GMT",
       "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 14:25:11 GMT",
-      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 03:20:17 GMT",
-      "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+        "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+        "pubDate": "Fri, 25 Dec 2026 07:21:37 -0500",
+        "description": "Pope Leo XIV called for an awakening of the world&apos;s conscience in his traditional Christmas Day message, lamenting &quot;the darkness and cold&quot; suffered by children in Ukraine, Gaza and Suda"
+      },
+      {
+        "title": "How AI companies can avoid paying their fair share",
+        "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+        "pubDate": "Fri, 25 Dec 2026 07:00:00 -0500",
+        "description": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage."
+      },
+      {
+        "title": "Trump says he will sign a bill curbing China&apos;s access to advanced U.S. computing chips",
+        "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+        "pubDate": "Fri, 25 Dec 2026 05:56:42 -0500",
+        "description": "President Trump said that he will sign legislation that would restrict China&apos;s access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to "
+      },
+      {
+        "title": "How &apos;love thy neighbor&apos; became a political rallying cry",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+        "pubDate": "Fri, 25 Dec 2026 05:00:00 -0500",
+        "description": "The message is known as Jesus&apos;  &quot;greatest commandment,&quot; in which he tells Christians to &quot;love your neighbor as yourself.&quot; In 2026, the idea of loving one&apos;s neighbor becam"
+      },
+      {
+        "title": "Morning news brief",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+        "pubDate": "Fri, 25 Dec 2026 04:47:36 -0500",
+        "description": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
+      },
+      {
+        "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+        "pubDate": "Fri, 25 Dec 2026 04:47:07 -0500",
+        "description": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique "
+      },
+      {
+        "title": "Woman recalls how she became an organ donor for a child",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+        "pubDate": "Fri, 25 Dec 2026 04:46:32 -0500",
+        "description": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift."
+      },
       {
         "title": "California encourages Colorado River states to follow its lead",
         "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
@@ -111,48 +153,6 @@
         "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
         "pubDate": "Thu, 24 Dec 2026 14:39:49 -0500",
         "description": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference."
-      },
-      {
-        "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-        "pubDate": "Thu, 24 Dec 2026 09:40:34 -0500",
-        "description": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year&apos;s and Orthodox Christm"
-      },
-      {
-        "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-        "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-        "pubDate": "Thu, 24 Dec 2026 06:30:18 -0500",
-        "description": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks"
-      },
-      {
-        "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-        "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-        "pubDate": "Thu, 24 Dec 2026 06:13:06 -0500",
-        "description": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
-      },
-      {
-        "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-        "pubDate": "Thu, 24 Dec 2026 05:01:00 -0500",
-        "description": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space co"
-      },
-      {
-        "title": "Taliban just ousted female polio vaccinators. One woman&apos;s reaction: &apos;I wept for days&apos;",
-        "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
-        "description": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
-      },
-      {
-        "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
-        "description": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and &apos;70s, including &quot;Sherry&quot; and &quot;Big Girls Don&apos;t Cry.&quot; His life inspired the Broadway hit  &lt;em&gt;Jers"
-      },
-      {
-        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-        "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
-        "description": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
       }
     ],
     "Canada": []
