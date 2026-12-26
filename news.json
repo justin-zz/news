@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T00:26:34.329Z",
+  "updated": "2026-12-26T06:27:01.516Z",
   "world": [
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 23:21:36 GMT",
-      "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+      "pubDate": "Sat, 26 Dec 2026 04:59:12 GMT",
+      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -32,16 +32,28 @@
       "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
     },
     {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT",
-      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 25 Dec 2026 17:42:42 GMT",
+      "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
     },
     {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 25 Dec 2026 00:22:28 GMT",
       "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+    },
+    {
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 05:23:39 GMT",
+      "description": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+    },
+    {
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 05:10:00 GMT",
+      "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
     },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -62,18 +74,6 @@
       "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 16:58:08 GMT",
-      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
-    },
-    {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 23:45:25 GMT",
-      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
-    },
-    {
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 14:22:48 GMT",
@@ -86,10 +86,10 @@
       "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
     },
     {
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 19:53:56 GMT",
-      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy."
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 03:50:18 GMT",
+      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
     }
   ],
   "regions": {
