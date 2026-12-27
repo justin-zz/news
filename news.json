@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26T22:36:44.836Z",
+  "updated": "2026-12-27T02:12:43.776Z",
   "world": [
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 00:38:41 GMT",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
@@ -14,34 +26,28 @@
       "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
     },
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 21:38:10 GMT",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT",
       "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 18:27:47 GMT",
-      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years."
-    },
-    {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT",
-      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+      "pubDate": "Sat, 26 Dec 2026 23:03:13 GMT",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 16:14:23 GMT",
       "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -84,16 +90,16 @@
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 15:12:08 GMT",
       "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
-    },
-    {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 00:22:28 GMT",
-      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Nor&apos;easter could disrupt travel as millions head home after Christmas",
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+        "pubDate": "Sat, 26 Dec 2026 18:30:51 -0500",
+        "description": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country."
+      },
       {
         "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
         "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
         "pubDate": "Fri, 25 Dec 2026 13:50:32 -0500",
         "description": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
-      },
-      {
-        "title": "Gravity isn&apos;t enough. The spotted lanternfly&apos;s waste disposal system needs a catapult",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-        "pubDate": "Fri, 25 Dec 2026 12:33:44 -0500",
-        "description": "New research uncovers spotted lanternflies&apos; innovative solution to expelling its sticky waste."
       }
     ],
     "Canada": []
