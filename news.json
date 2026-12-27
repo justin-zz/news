@@ -1,17 +1,23 @@
 {
-  "updated": "2026-12-27T02:12:43.776Z",
+  "updated": "2026-12-27T09:10:15.437Z",
   "world": [
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 00:38:41 GMT",
+      "pubDate": "Sun, 27 Dec 2026 06:48:17 GMT",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "pubDate": "Sun, 27 Dec 2026 07:45:52 GMT",
       "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT",
+      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -26,22 +32,28 @@
       "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
     },
     {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT",
-      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-    },
-    {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 23:03:13 GMT",
       "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+    },
+    {
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 07:26:19 GMT",
+      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 16:14:23 GMT",
       "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -56,16 +68,16 @@
       "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
     },
     {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 12:10:29 GMT",
-      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
-    },
-    {
       "title": "Japan's defence minister admits failures over soldier's death",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sat, 26 Dec 2026 05:10:00 GMT",
       "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 12:10:29 GMT",
+      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
     },
     {
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
@@ -78,22 +90,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 25 Dec 2026 21:01:04 GMT",
       "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
-    },
-    {
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 07:05:51 GMT",
-      "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom."
-    },
-    {
-      "title": "US storm continues to disrupt holiday travel",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 15:12:08 GMT",
-      "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+        "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+        "pubDate": "Sun, 27 Dec 2026 02:31:29 -0500",
+        "description": "The presidential vote is seen as important for Serbia&apos;s student movement as it assumes control over the country&apos;s administration after toppling the government of strongman Aleksandar Vucic f"
+      },
+      {
+        "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+        "pubDate": "Sat, 26 Dec 2026 23:25:20 -0500",
+        "description": "The demonstrations against Prime Minister Gadi Eisenkot&apos;s government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel&apos;s Palestinian citizen"
+      },
       {
         "title": "Nor&apos;easter could disrupt travel as millions head home after Christmas",
         "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
@@ -141,18 +153,6 @@
         "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
         "pubDate": "Sat, 26 Dec 2026 04:09:57 -0500",
         "description": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
-      },
-      {
-        "title": "Faith leaders warn AI personhood would harm society",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-        "pubDate": "Fri, 25 Dec 2026 17:23:20 -0500",
-        "description": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. &quot;Human identity and human destiny are at stake,&quot; they write in an o"
-      },
-      {
-        "title": "Storms continue to disrupt travel as the holidays provide no break from winter&apos;s grasp",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-        "pubDate": "Fri, 25 Dec 2026 13:50:32 -0500",
-        "description": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
       }
     ],
     "Canada": []
