@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:52:45.725Z",
+  "updated": "2026-12-28T00:32:18.412Z",
   "world": [
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -10,7 +10,7 @@
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 20:52:19 GMT",
+      "pubDate": "Sun, 27 Dec 2026 21:08:48 GMT",
       "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
     },
     {
@@ -28,13 +28,13 @@
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 18:18:37 GMT",
+      "pubDate": "Sun, 27 Dec 2026 22:37:54 GMT",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
     },
     {
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "pubDate": "Sun, 27 Dec 2026 21:55:31 GMT",
       "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
     },
     {
@@ -95,6 +95,12 @@
   "regions": {
     "US": [
       {
+        "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+        "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+        "pubDate": "Sun, 27 Dec 2026 16:12:10 -0500",
+        "description": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won&apos;t surrender. Relations between the U.S. and Cuba have deteriorated due to increa"
+      },
+      {
         "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
         "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
         "pubDate": "Sun, 27 Dec 2026 14:07:38 -0500",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
         "pubDate": "Sat, 26 Dec 2026 18:30:51 -0500",
         "description": "A powerful nor&apos;easter will &quot;explosively intensify,&quot; bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service"
-      },
-      {
-        "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-        "pubDate": "Sat, 26 Dec 2026 12:13:16 -0500",
-        "description": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut."
       }
     ],
     "Canada": []
