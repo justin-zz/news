@@ -1,23 +1,41 @@
 {
-  "updated": "2026-12-28T00:32:18.412Z",
+  "updated": "2026-12-28T07:41:00.328Z",
   "world": [
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 07:07:03 GMT",
+      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 23:05:52 GMT",
+      "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 01:13:42 GMT",
+      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+    },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:08:48 GMT",
-      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT",
-      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -32,10 +50,10 @@
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:55:31 GMT",
-      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT",
+      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
       "title": "Historic Paris BHV department store closes after 170 years",
@@ -62,38 +80,26 @@
       "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 20:45:16 GMT",
-      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 19:07:14 GMT",
+      "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
     },
     {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT",
-      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-    },
-    {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 16:48:08 GMT",
-      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 16:14:23 GMT",
-      "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 15:19:58 GMT",
-      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 16:40:24 GMT",
+      "description": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+        "pubDate": "Mon, 28 Dec 2026 01:31:56 -0500",
+        "description": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of  servers containing Nvidia "
+      },
       {
         "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
         "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
@@ -147,12 +153,6 @@
         "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
         "pubDate": "Sat, 26 Dec 2026 23:25:20 -0500",
         "description": "The demonstrations against Prime Minister Gadi Eisenkot&apos;s government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel&apos;s Palestinian citizen"
-      },
-      {
-        "title": "Nor&apos;easter could disrupt travel as millions head home after Christmas",
-        "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-        "pubDate": "Sat, 26 Dec 2026 18:30:51 -0500",
-        "description": "A powerful nor&apos;easter will &quot;explosively intensify,&quot; bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service"
       }
     ],
     "Canada": []
