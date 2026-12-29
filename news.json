@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-29T17:40:52.806Z",
+  "updated": "2026-12-29T23:01:35.438Z",
   "world": [
     {
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:34:52 GMT",
-      "description": "Satellite images showed at least one building had been almost entirely destroyed."
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 20:40:58 GMT",
+      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:34:32 GMT",
+      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
     },
     {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -20,15 +26,21 @@
       "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
     },
     {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 17:54:00 GMT",
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+    },
+    {
       "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 29 Dec 2026 11:19:52 GMT",
       "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
     },
     {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 17:09:57 GMT",
+      "pubDate": "Tue, 29 Dec 2026 22:06:58 GMT",
       "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
     },
     {
@@ -78,22 +90,40 @@
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Sun, 27 Dec 2026 13:34:38 GMT",
       "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 22:37:54 GMT",
-      "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT",
-      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Report says New Jersey organ transplant organization&apos;s practices put patients at risk",
+        "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+        "pubDate": "Tue, 29 Dec 2026 17:08:49 -0500",
+        "description": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions."
+      },
+      {
+        "title": "Life goes on in Havana the day after",
+        "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+        "pubDate": "Tue, 29 Dec 2026 16:41:24 -0500",
+        "description": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic "
+      },
+      {
+        "title": "Spacewalk to replace faulty pump on ISS successful",
+        "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+        "pubDate": "Tue, 29 Dec 2026 15:40:14 -0500",
+        "description": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station."
+      },
+      {
+        "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+        "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+        "pubDate": "Tue, 29 Dec 2026 15:01:21 -0500",
+        "description": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers&apos; health — at risk"
+      },
+      {
+        "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China&apos;s criticism",
+        "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+        "pubDate": "Tue, 29 Dec 2026 12:36:55 -0500",
+        "description": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
+      },
       {
         "title": "&apos;Bigger than Barack Obama&apos;s election&apos;: Scholars reflect on Mississippi Senate race",
         "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
@@ -107,10 +137,10 @@
         "description": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what&apos;s workin"
       },
       {
-        "title": "U.N. Security Council to hold emergency meeting on Trump&apos;s Cuba attack",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
         "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
         "pubDate": "Tue, 29 Dec 2026 06:20:54 -0500",
-        "description": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill."
+        "description": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted &quot;to protect the American homeland from a growing offensive military threat.&quot; But even major U.S. allies showed skeptic"
       },
       {
         "title": "Red Cross deal renews scrutiny over Trump&apos;s presidential library foundation donations",
@@ -123,36 +153,6 @@
         "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
         "pubDate": "Tue, 29 Dec 2026 05:00:00 -0500",
         "description": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026."
-      },
-      {
-        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-        "pubDate": "Tue, 29 Dec 2026 05:00:00 -0500",
-        "description": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship."
-      },
-      {
-        "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-        "pubDate": "Tue, 29 Dec 2026 05:00:00 -0500",
-        "description": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits &quot;into the wind,&quot; analyst says"
-      },
-      {
-        "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-        "pubDate": "Tue, 29 Dec 2026 05:00:00 -0500",
-        "description": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He&apos;ll be the first Muslim American to serve in the Senate."
-      },
-      {
-        "title": "Morning news brief",
-        "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-        "pubDate": "Tue, 29 Dec 2026 04:44:54 -0500",
-        "description": "President Trump&apos;s strike on Cuba raises questions about what comes next, Cuba&apos;s president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country."
-      },
-      {
-        "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-        "pubDate": "Tue, 29 Dec 2026 04:44:50 -0500",
-        "description": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves."
       }
     ],
     "Canada": []
