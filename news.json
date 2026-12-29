@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T18:28:49.566Z",
+  "updated": "2026-12-29T02:02:47.098Z",
   "world": [
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Mon, 28 Dec 2026 10:58:53 GMT",
-      "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 00:02:30 GMT",
+      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -44,7 +44,7 @@
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Mon, 28 Dec 2026 07:15:27 GMT",
       "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
@@ -95,6 +95,36 @@
   "regions": {
     "US": [
       {
+        "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+        "pubDate": "Mon, 28 Dec 2026 18:12:47 -0500",
+        "description": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not tak"
+      },
+      {
+        "title": "Cuba vows defiance after U.S. military strikes",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+        "pubDate": "Mon, 28 Dec 2026 16:59:07 -0500",
+        "description": "The U.S. military struck a Cuban navy shipyard in what President Trump has called &quot;precision strikes&quot; to destroy Cuba&apos;s offensive. Cuban denies it has any offensive military capability "
+      },
+      {
+        "title": "Military analyst calls U.S. strikes on Cuba &apos;reckless&apos;",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+        "pubDate": "Mon, 28 Dec 2026 16:56:21 -0500",
+        "description": "NPR&apos;s Elissa Nadworny talks with Jennifer Kavanagh, senior fellow &amp; director of military analysis at Defense Priorities, about the U.S. strikes on Cuba."
+      },
+      {
+        "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here&apos;s its history",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+        "pubDate": "Mon, 28 Dec 2026 14:34:09 -0500",
+        "description": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level."
+      },
+      {
+        "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+        "pubDate": "Mon, 28 Dec 2026 14:30:58 -0500",
+        "description": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as &quot;commander in chief.&quot; A new congress could chang"
+      },
+      {
         "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
         "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
         "pubDate": "Mon, 28 Dec 2026 11:42:44 -0500",
@@ -123,36 +153,6 @@
         "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
         "pubDate": "Mon, 28 Dec 2026 06:00:00 -0500",
         "description": "As 2026 comes to a close, we&apos;re taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our think"
-      },
-      {
-        "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-        "pubDate": "Mon, 28 Dec 2026 05:00:00 -0500",
-        "description": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can&apos;t keep patients safe and health"
-      },
-      {
-        "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-        "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-        "pubDate": "Mon, 28 Dec 2026 05:00:00 -0500",
-        "description": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patient"
-      },
-      {
-        "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-        "pubDate": "Mon, 28 Dec 2026 05:00:00 -0500",
-        "description": "It&apos;s the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term."
-      },
-      {
-        "title": "Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-        "pubDate": "Mon, 28 Dec 2026 05:00:00 -0500",
-        "description": "Botched lethal injections and the military&apos;s first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows."
-      },
-      {
-        "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-        "pubDate": "Mon, 28 Dec 2026 05:00:00 -0500",
-        "description": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions."
       }
     ],
     "Canada": []
