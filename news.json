@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-30T18:59:01.866Z",
+  "updated": "2026-12-31T00:23:43.308Z",
   "world": [
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 21:03:27 GMT",
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    },
     {
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
@@ -14,16 +20,16 @@
       "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 17:46:28 GMT",
-      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
-    },
-    {
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT",
       "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 18:02:06 GMT",
+      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
     },
     {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -32,16 +38,16 @@
       "description": "The latest attacks have drawn condemnation from countries around the world."
     },
     {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT",
+      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience."
+    },
+    {
       "title": "California reels from another winter storm as New Year's parade faces uncertainty",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 30 Dec 2026 18:09:22 GMT",
       "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds."
-    },
-    {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 08:25:19 GMT",
-      "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -50,10 +56,10 @@
       "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
     },
     {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:02:06 GMT",
-      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 08:25:19 GMT",
+      "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
     },
     {
       "title": "Resident investigated after eight killed in German building collapse",
@@ -84,16 +90,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 30 Dec 2026 17:50:01 GMT",
       "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT",
-      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+        "pubDate": "Wed, 30 Dec 2026 17:44:09 -0500",
+        "description": "A state commission said convicted sex offender Jeffrey Epstein&apos;s home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report "
+      },
+      {
+        "title": "California will ring in the New Year with heavy rain and snow",
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+        "pubDate": "Wed, 30 Dec 2026 14:57:31 -0500",
+        "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
+      },
       {
         "title": "Greetings from Iraq&apos;s central marshes, where water is returning after drought",
         "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
@@ -141,18 +153,6 @@
         "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
         "pubDate": "Wed, 30 Dec 2026 05:00:00 -0500",
         "description": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that."
-      },
-      {
-        "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-        "pubDate": "Wed, 30 Dec 2026 05:00:00 -0500",
-        "description": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they&apos;re nuisances that promote underage smoking and other drug"
-      },
-      {
-        "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
-        "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
-        "pubDate": "Wed, 30 Dec 2026 05:00:00 -0500",
-        "description": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer."
       }
     ],
     "Canada": []
