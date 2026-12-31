@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T15:34:55.387Z",
+  "updated": "2026-12-31T21:41:40.405Z",
   "world": [
     {
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 13:29:33 GMT",
+      "pubDate": "Thu, 31 Dec 2026 17:53:40 GMT",
       "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
@@ -14,16 +14,16 @@
       "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 14:55:56 GMT",
-      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+      "pubDate": "Thu, 31 Dec 2026 20:15:31 GMT",
+      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 08:35:33 GMT",
-      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:09:02 GMT",
+      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -32,10 +32,10 @@
       "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
     {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 10:11:44 GMT",
-      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:09:13 GMT",
+      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
     },
     {
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -48,6 +48,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 10:52:37 GMT",
       "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+    },
+    {
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 10:11:44 GMT",
+      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
     },
     {
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -84,16 +90,22 @@
       "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 01:16:09 GMT",
       "description": "The latest attacks have drawn condemnation from countries around the world."
-    },
-    {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 16:12:12 GMT",
-      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "2026 was the year that AI became impossible to ignore",
+        "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+        "pubDate": "Thu, 31 Dec 2026 12:31:03 -0500",
+        "description": "From AI agents going &quot;rogue&quot; to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
+      },
+      {
+        "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+        "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+        "pubDate": "Thu, 31 Dec 2026 12:24:51 -0500",
+        "description": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft."
+      },
       {
         "title": "California storm disrupts New Year&apos;s plans. And, missed chances to investigate Epstein",
         "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
@@ -107,16 +119,16 @@
         "description": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
       },
       {
-        "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-        "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-        "pubDate": "Thu, 31 Dec 2026 05:00:00 -0500",
-        "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.&lt;br"
-      },
-      {
         "title": "4 tiny tweaks to help you get back into an old hobby",
         "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
         "pubDate": "Thu, 31 Dec 2026 05:00:00 -0500",
         "description": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you&apos;ve been aiming for.&lt;br&gt;"
+      },
+      {
+        "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+        "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+        "pubDate": "Thu, 31 Dec 2026 05:00:00 -0500",
+        "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.&lt;br"
       },
       {
         "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -137,22 +149,10 @@
         "description": "A state commission said convicted sex offender Jeffrey Epstein&apos;s home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report "
       },
       {
-        "title": "California will ring in the New Year with heavy rain and snow",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-        "pubDate": "Wed, 30 Dec 2026 14:57:31 -0500",
-        "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
-      },
-      {
-        "title": "Greetings from Iraq&apos;s central marshes, where water is returning after drought",
-        "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-        "pubDate": "Wed, 30 Dec 2026 12:31:40 -0500",
-        "description": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer."
-      },
-      {
-        "title": "Hacker steals Google&apos;s powerful AI code, feds search for attacker",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-        "pubDate": "Wed, 30 Dec 2026 12:16:54 -0500",
-        "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack"
+        "title": "A tiny shrew, a spotted cat and 2026&apos;s other animal discoveries",
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+        "pubDate": "Wed, 30 Dec 2026 17:24:17 -0500",
+        "description": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters."
       }
     ],
     "Canada": []
