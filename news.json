@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:56:20.981Z",
+  "updated": "2027-01-02T04:58:45.422Z",
   "world": [
     {
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -95,6 +95,18 @@
   "regions": {
     "US": [
       {
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+        "pubDate": "Fri, 01 Jan 2027 22:38:24 -0500",
+        "description": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
+      },
+      {
+        "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "pubDate": "Fri, 01 Jan 2027 20:13:46 -0500",
+        "description": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
+      },
+      {
         "title": "The U.S. and Israel have launched new strikes against Iran",
         "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
         "pubDate": "Fri, 01 Jan 2027 18:48:46 -0500",
@@ -141,18 +153,6 @@
         "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
         "pubDate": "Fri, 01 Jan 2027 04:03:42 -0500",
         "description": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump&apos;s remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump&apos;s DC"
-      },
-      {
-        "title": "California high court rejects governor&apos;s request to commute hundreds of death row sentences",
-        "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-        "pubDate": "Fri, 01 Jan 2027 00:22:10 -0500",
-        "description": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California&apos;s death row before he leaves office in January after eight years and as he considers a"
-      },
-      {
-        "title": "The year ahead: What the world can expect in 2027",
-        "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-        "pubDate": "Fri, 01 Jan 2027 00:00:00 -0500",
-        "description": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what&apos;s next for the world?"
       }
     ],
     "Canada": []
