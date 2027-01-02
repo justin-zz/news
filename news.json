@@ -1,47 +1,29 @@
 {
-  "updated": "2027-01-02T12:00:20.954Z",
+  "updated": "2027-01-02T18:10:14.414Z",
   "world": [
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 17:56:26 GMT",
+      "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?"
+    },
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 02 Jan 2027 11:13:58 GMT",
-      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+      "pubDate": "Sat, 02 Jan 2027 17:48:09 GMT",
+      "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons."
     },
     {
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 02 Jan 2027 03:28:53 GMT",
-      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 15:20:32 GMT",
+      "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
     },
     {
-      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 02 Jan 2027 06:53:12 GMT",
-      "description": "The US and Israel launched missile and drone strikes on Friday night against Iran."
-    },
-    {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 18:18:02 GMT",
-      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
-    },
-    {
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 22:20:53 GMT",
-      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-    },
-    {
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 02 Jan 2027 02:33:52 GMT",
-      "description": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
-    },
-    {
-      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-      "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 19:52:32 GMT",
-      "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 21:48:47 GMT",
+      "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
     },
     {
       "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
@@ -50,22 +32,40 @@
       "description": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
     },
     {
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 02:33:52 GMT",
+      "description": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 22:20:53 GMT",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+    },
+    {
       "title": "Truck explosion in New York City injures eight people",
       "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 20:38:39 GMT",
       "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
     },
     {
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 21:48:47 GMT",
-      "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
-    },
-    {
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 17:37:50 GMT",
       "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+      "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
+      "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 19:52:32 GMT",
+      "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
     },
     {
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -80,20 +80,38 @@
       "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
     },
     {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 20:15:31 GMT",
-      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 02:43:08 GMT",
+      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT",
-      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 11:15:04 GMT",
+      "description": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile t"
     }
   ],
   "regions": {
     "US": [
+      {
+        "title": "&apos;Whole Earth Catalog&apos; co-creator and tech visionary Stewart Brand dies at 88",
+        "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+        "pubDate": "Sat, 02 Jan 2027 12:42:23 -0500",
+        "description": "Brand helped shape the hippie movement and went on to inspire generations of technologists and thinkers, including Steve Jobs."
+      },
+      {
+        "title": "Photos: See the aftermath of U.S.-Israel strikes",
+        "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+        "pubDate": "Sat, 02 Jan 2027 10:07:59 -0500",
+        "description": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.&lt;br&gt;"
+      },
+      {
+        "title": "Trump says attacks on Iran will continue until &apos;total victory&apos;",
+        "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+        "pubDate": "Sat, 02 Jan 2027 08:06:16 -0500",
+        "description": "Secretary of Defense Pete Hegseth said there will be no negotiation. Administration officials describe the renewed attacks as necessary for preventing potential threats."
+      },
       {
         "title": "What to do if you&apos;re having trouble getting your estrogen patch",
         "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
@@ -101,7 +119,7 @@
         "description": "Do call your pharmacist and doctor — but don&apos;t just cut the patch in half.&lt;strong&gt; &lt;/strong&gt;"
       },
       {
-        "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+        "title": "Estrogen patches are having a moment — and they can be difficult to get",
         "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
         "pubDate": "Sat, 02 Jan 2027 05:00:00 -0500",
         "description": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem."
@@ -135,24 +153,6 @@
         "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
         "pubDate": "Fri, 01 Jan 2027 09:44:40 -0500",
         "description": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon."
-      },
-      {
-        "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-        "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-        "pubDate": "Fri, 01 Jan 2027 07:23:19 -0500",
-        "description": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year."
-      },
-      {
-        "title": "Pope urges peace and salvation for world dominated by &apos;worship of power&apos;",
-        "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-        "pubDate": "Fri, 01 Jan 2027 06:50:49 -0500",
-        "description": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the &quot;worship of power&quot; and thirst for technological progress."
-      },
-      {
-        "title": "Planning commission advances Trump projects in a marathon New Year&apos;s Eve meeting",
-        "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-        "pubDate": "Fri, 01 Jan 2027 04:17:40 -0500",
-        "description": "The National Capital Planning Commission advanced Trump&apos;s construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress."
       }
     ],
     "Canada": []
